@@ -5,3 +5,4 @@ __pycache__/
 model/adapters/
 data/raw/*
 !data/raw/.gitkeep
+data/index/
