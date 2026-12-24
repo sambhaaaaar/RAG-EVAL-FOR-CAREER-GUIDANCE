@@ -124,7 +124,6 @@ partner institutions.
 [page 6]
 INFORMATION BULLETIN NEET (UG)-2026
 A. LIST OF ABBREVIATIONS
-1
 AACCC: AFMC; AYUSH Admission Central Counselling Committee: Armed Forces Medical College
 AACCC: AFMS; AYUSH Admission Central Counselling Committee: Armed Forces Medical Services
 AACCC: AIIMS; AYUSH Admission Central Counselling Committee: All India Institute of Medical Sciences
@@ -172,15 +171,11 @@ AACCC: PwD; AYUSH Admission Central Counselling Committee: Persons with Disabili
 AACCC: UGMEB; AYUSH Admission Central Counselling Committee: Under Graduate Medical Education Board
 AACCC: AIQ; AYUSH Admission Central Counselling Committee: All India Quota
 AACCC: CSC; AYUSH Admission Central Counselling Committee: Common Services Centre
+1
 
 [page 7]
 INFORMATION BULLETIN NEET (UG)-2026
 B. IMPORTANT INFORMATION AND DATES AT A GLANCE
-Instructions in the Information Bulletin may change /updated based on decisions taken by the NTA
-and other authorities from time to time. Aspirants are, therefore, advised to regularly visit the NTA
-official website at www.nta.ac.in and https://neet.nta.nic.in/ for further updates, instructions, or
-public notices regarding NEET (UG) - 2026.
-2
 EVENTS: Online Submission of Application Form; DATES: 08 February 2026 to 08 March 2026 (upto 09:00 P.M.)
 EVENTS: Last date of successful transaction of fee through Credit/Debit Card/Net-Banking/UPI; DATES: 08 March 2026 (upto 11:50 P.M.)
 EVENTS: Correction in Particulars; DATES: 10 March 2026 to 12 March 2026
@@ -206,6 +201,11 @@ EVENTS: Physics; MCQ (Multiple Choice Questions) with four options and single co
 EVENTS: Chemistry; 45; 180
 EVENTS: Biology (Botany & Zoology); 90; 360
 180; 720
+Instructions in the Information Bulletin may change /updated based on decisions taken by the NTA
+and other authorities from time to time. Aspirants are, therefore, advised to regularly visit the NTA
+official website at www.nta.ac.in and https://neet.nta.nic.in/ for further updates, instructions, or
+public notices regarding NEET (UG) - 2026.
+2
 
 [page 8]
 INFORMATION BULLETIN NEET (UG)-2026
@@ -308,23 +308,23 @@ institutions/State Governments for the latest updates.
 [page 11]
 INFORMATION BULLETIN NEET (UG)-2026
 4. RELATED MINISTRIES / DEPARTMENTS / BODIES / REGULATIONS / WEBSITES
-6
 1.; Ministry of Health & Family Welfare of Central Government (https://www. mohfw.gov.in /) & Department of Medical Education of State Government s / UTs; NMC; Graduate Medical Education Regulations (1997), as amended from time to time (https://www.nmc.or g.in/rules- regulations/graduate -medical-education- regulations-1997) (https://www.nmc.or g.in/e-gazette/e- gazette-nmc); www.nmc.org.in; For information relating to the Regulations on Graduate Medical Education (MBBS and NEET).
 DCI; BDS COURSE REGULATIONS (2007), as amended from time to time.; www.dciindia.gov.in; For information relating to BDS Course and Regulations for admission to BDS.
 DGHS; Directorate General of Health Services; www.dghs.gov.in; For information relating to quota, admission, and counselling- related policy matters.
 MCC of DGHS; Counselling Scheme for NEET (UG); https://mcc.nic.in/U GCounselling/; For information relating to counselling dates/ procedures etc. under 15% All India Quota of Seats for MBBS / BDS
 Counselling Authority of respective State Governments / UTs; Guidelines issued by the respective Directorate of Medical Education; Please see Appendix-II relating to the contact details of the Medical Counselling Committee of the Directorate of Medical Education of the respective State Government.; For information relating to counselling dates/procedures etc. for State Quota Seats for MBBS / BDS
 2.; Ministry of AYUSH, Govt. of India; National Commission for Indian System of Medicine (NCISM); 1. Minimum Standards of Undergraduate Ayurveda Education Regulations, 2022 2. Minimum Standards of Undergraduate Unani Regulations, 2022 3. Minimum Standards of Undergraduate; https://ncismindia.o rg; chairman@ncismin dia.org secretary@ncismin dia.org; helpdesk@ncismin dia.org; For information relating to BAMS, BSMS & BUMS Courses and Regulations relating to them.
+6
 
 [page 12]
 INFORMATION BULLETIN NEET (UG)-2026
-7
 Siddha Education Regulations, 2022
 National Commission for Homoeopathy (NCH); National Commission for Homoeopathy Act, 2020, National Commission for Homoeopathy (Homoeopathy Graduate Degree Course – Bachelor of Homoeopathic Medicine and Surgery (B.H.M.S) Regulations -2022. National Commission for Homoeopathy (Homoeopathy Graduate Degree Course – Bachelor of Homoeopathic Medicine and Surgery (B.H.M.S.) Amendment Regulations 2025.; https://nch.org.in; For information relating to BHMS Course.
 AYUSH Admissions Central Counseling Committee (AACCC); Counselling Guidelines issued by NCISM/NCH; https://aaccc.gov.in /aacccug/home/ho mepage; For information relating to counselling dates/procedures etc. under Central Quota of Seats for BAMS, BSMS, BUMS & BHMS.
 AYUSH Admissions Counselling Committee of respective State Governments and UTs; Counselling Guidelines issued by NCISM/NCH and respective State Governments / UTs.; The website of the Directorate of AYUSH of respective State Governments and UTs may be referred to.; For information relating to counselling dates/procedures etc. under State Quota of Seats for BAMS, BSMS, BUMS & BHMS.
 3.; Ministry of Education (MoE), Department of Higher Education (TS-1) Section (https://www. education.go v.in/en/highe r_education); National Testing Agency (NTA); Information Bulletins issued by NTA for the Exams conducted by it.; www.nta.ac.in; For information about NTA and the exams conducted by it.
 Information Bulletin of NEET (UG); https://neet.nta.nic.i n/; Information relating to NEET (UG)
+7
 
 [page 13]
 INFORMATION BULLETIN NEET (UG)-2026
@@ -506,10 +506,10 @@ time.
 
 [page 17]
 INFORMATION BULLETIN NEET (UG)-2026
+U nder no circumstances, candidates will be allowed to fill more than one Application Form. Therefore, please ta ke utmost care while filling up the particulars. Strict action will be taken, even at a later stage, against such candidates who have filled more than one Application Form and will be treated as Unfair means (UFM). In case, it is found at any time in the future that the Candidate has used/uploaded the photograph, signature, and certificate(s) of someone else in his/ her Application Form/Admit Card or he/she has tampered his/her Admit Card/Result/Scorecard, these acts of the candidate shall be treated under Unfair Means (UFM) Practices and actions taken as detailed under the provisions of the Information Bulletin relating to Unfair Means Practices. If during any stage of examination, any doubt arises that a candidate has filled in multiple forms or impersonated or not provided genuine information or given fake or false information or the likes such a candidate can be asked to give additional proof of his identity at any point of time. If at any stage, including after declaration of result, it is found that the candidate has submitted duplicate forms or has been involved in any form of impersonation or fabricated facts, such candidate shall be liable for severe penalty including being debarred from taking the NTA examination for a period of three years. Such candidates shall also be liable for suitable criminal action under relevant laws of the country.: Application/Candidature of candidates submitting false and fabricated information (Documents uploaded during filling of Application Form, OMR Answer Sheet, Score Card etc.) will be rejected and such candidates will be further debarred from appearing in examinations conducted by NTA. Such candidates will also be prosecuted under applicable laws for a criminal offense and suitably penalized.
 Choice of exam cities displayed to the candidates will be only on the basis of permanent and
 present addresses filled during Online Application Form of NEET (UG) - 2026.
 12
-U nder no circumstances, candidates will be allowed to fill more than one Application Form. Therefore, please ta ke utmost care while filling up the particulars. Strict action will be taken, even at a later stage, against such candidates who have filled more than one Application Form and will be treated as Unfair means (UFM). In case, it is found at any time in the future that the Candidate has used/uploaded the photograph, signature, and certificate(s) of someone else in his/ her Application Form/Admit Card or he/she has tampered his/her Admit Card/Result/Scorecard, these acts of the candidate shall be treated under Unfair Means (UFM) Practices and actions taken as detailed under the provisions of the Information Bulletin relating to Unfair Means Practices. If during any stage of examination, any doubt arises that a candidate has filled in multiple forms or impersonated or not provided genuine information or given fake or false information or the likes such a candidate can be asked to give additional proof of his identity at any point of time. If at any stage, including after declaration of result, it is found that the candidate has submitted duplicate forms or has been involved in any form of impersonation or fabricated facts, such candidate shall be liable for severe penalty including being debarred from taking the NTA examination for a period of three years. Such candidates shall also be liable for suitable criminal action under relevant laws of the country.: Application/Candidature of candidates submitting false and fabricated information (Documents uploaded during filling of Application Form, OMR Answer Sheet, Score Card etc.) will be rejected and such candidates will be further debarred from appearing in examinations conducted by NTA. Such candidates will also be prosecuted under applicable laws for a criminal offense and suitably penalized.
 
 [page 18]
 INFORMATION BULLETIN NEET (UG)-2026
@@ -525,6 +525,9 @@ proof/Mobile Number, email id, etc. may be kept ready. Candidates are advised to
 the “Replica of Application Form” as given in (Appendix-IX), before the actual filling
 of the Application.
 b) The candidates need to provide any one of the following identity details given below:
+Indian Nationals of all States; Aadhaar Card, Indian Passport Number, DigiLocker, PAN Card Number or any other valid/current Central/State Government issued Photo Identity Card.
+Category of Candidates: NRIs; Types of permissible IDs: Passport Number
+Foreign Nationals/ OCI; Passport Number
 c) To avoid the need for submitting additional documents, candidates may
 consider using their own Aadhaar Card as the mode of Identity verification
 while filling the online application form.
@@ -542,9 +545,6 @@ Candidates must carefully read the Instructions (including how to fill up Applic
 in the Information Bulletin available on the NTA Website. Candidate not complying with the Instructions
 shall be summarily disqualified.
 13
-Indian Nationals of all States; Aadhaar Card, Indian Passport Number, DigiLocker, PAN Card Number or any other valid/current Central/State Government issued Photo Identity Card.
-Category of Candidates: NRIs; Types of permissible IDs: Passport Number
-Foreign Nationals/ OCI; Passport Number
 
 [page 19]
 INFORMATION BULLETIN NEET (UG)-2026
@@ -697,7 +697,6 @@ signed and attested certificate, along with a recent photograph duly certified b
 School/College Principal or Headmaster/obtain attestation from a Class-I Gazetted
 Officer, such as Tehsildar, Revenue Officer, SDM, DM / Class-I Gazetted Officer of the
 Indian Embassy (for NRI candidates) as per Annexure-VI.
-17
 Candidate’s Photograph: to be uploaded in JPG/JPEG format: Note: Same Passport size is to be used for uploading with Online Application Form and for
 Candidate’s Photograph: to be uploaded in JPG/JPEG format: pasting on Attendance Sheet at the Examination Centre / Counselling / Admission.
 Candidate’s Photograph: to be uploaded in JPG/JPEG format: Candidates are reminded to keep 6 to 8 passport size and 4 to 6 Post Card size (4”X6”) colour
@@ -723,6 +722,7 @@ Candidate’s Photograph: to be uploaded in JPG/JPEG format: • The candidate s
 Candidate’s Photograph: to be uploaded in JPG/JPEG format: • File size must be between 50 kb to 300 kb.
 Candidate’s Photograph: to be uploaded in JPG/JPEG format: Further, unclear Left and Right hand fingers and thumb Impressions in Online Application Forms
 Candidate’s Photograph: to be uploaded in JPG/JPEG format: will also be rejected.
+17
 
 [page 23]
 INFORMATION BULLETIN NEET (UG)-2026
@@ -748,7 +748,6 @@ that Application Form has not been submitted successfully.
 • Online Transaction Password (OTP) generated on the NEET (UG) - 2026 website while
 registering/submitting the form will be valid for 10 minutes only. After the lapse of this period,
 candidates need to click on the link “RESEND OTP” to generate a new OTP.
-18
 Note: In case, the fee payment status is not ‘OK’ or ‘Success’ the candidates are advised:: • If the fee is paid through a credit/debit card and the status is not OK or Success, it means the
 Note: In case, the fee payment status is not ‘OK’ or ‘Success’ the candidates are advised:: transaction is cancelled. Therefore, such candidates have to pay the fee once again and ensure
 Note: In case, the fee payment status is not ‘OK’ or ‘Success’ the candidates are advised:: the OK or Success fee status.
@@ -767,10 +766,29 @@ Note: In case, the fee payment status is not ‘OK’ or ‘Success’ the candi
 Note: In case, the fee payment status is not ‘OK’ or ‘Success’ the candidates are advised:: payment is received, after declaration of result and then the fee reconciliation by NTA.
 The final submission of the Online Application Form will remain incomplete if Step 3 or: Payment Process is not complete. Such forms will stand rejected and no correspondence
 The final submission of the Online Application Form will remain incomplete if Step 3 or: on this account will be entertained.
+18
 
 [page 24]
 INFORMATION BULLETIN NEET (UG)-2026
+Download, save and print sufficient number of hard copies of the Confirmation Page of the: Application Form (which would be downloadable only after successful remittance of fee) for
+Download, save and print sufficient number of hard copies of the Confirmation Page of the: future references.
+Download, save and print sufficient number of hard copies of the Confirmation Page of the: All 3 Steps can be done together or at separate timings. The submission of the application
+Download, save and print sufficient number of hard copies of the Confirmation Page of the: of a candidate will be considered successful and his/her candidature would be confirmed
+Download, save and print sufficient number of hard copies of the Confirmation Page of the: only on the successful transaction/receipt of the prescribed application fee.
+Download, save and print sufficient number of hard copies of the Confirmation Page of the: Once finally submitted, particulars in certain specific fields may be changed only
+Download, save and print sufficient number of hard copies of the Confirmation Page of the: during the stipulated correction window period. After that, no communication in this
+Download, save and print sufficient number of hard copies of the Confirmation Page of the: regard would be entertained.
 3. CHECK LIST FOR FILLING THE ONLINE APPLICATION FORM
+The candidates are advised to ensure the following points before submitting the Online Application: Forms:
+(i) Whether they fulfill the prescribed eligibility conditions for the Test
+(; ii) That they have selected their gender viz. Male/Female/Third Gender correctly.
+(; iii) That they have selected their category viz General/General-EWS/OBC-NCL (Non-
+Creamy Layer)/SC/ST correctly.
+(; iv) That the Person with Benchmark Disability candidate has filled the relevant
+column in the Online Application Form correctly. Only PwBD candidates with
+Benchmark disabilities have to fill this column and the others have to leave it blank.
+(; v) Whether they have kept a Printout of Application Form (Confirmation Page) for their
+own record.
 NOTE:
 a) For PwD/PwBD candidates, the details of the UDID Card as uploaded will be verified from UDID
 portal of the Department of Empowerment of Persons with Disabilities (DePwD). Those who do
@@ -793,24 +811,6 @@ d) To streamline the process for NEET (UG)-2026, all eligible aspirants have bee
 ensure that the following documents are updated well in advance before applying for NEET
 (UG)-2026 in order to avoid any discrepancies, grievances or rejection at a later stage:
 19
-Download, save and print sufficient number of hard copies of the Confirmation Page of the: Application Form (which would be downloadable only after successful remittance of fee) for
-Download, save and print sufficient number of hard copies of the Confirmation Page of the: future references.
-Download, save and print sufficient number of hard copies of the Confirmation Page of the: All 3 Steps can be done together or at separate timings. The submission of the application
-Download, save and print sufficient number of hard copies of the Confirmation Page of the: of a candidate will be considered successful and his/her candidature would be confirmed
-Download, save and print sufficient number of hard copies of the Confirmation Page of the: only on the successful transaction/receipt of the prescribed application fee.
-Download, save and print sufficient number of hard copies of the Confirmation Page of the: Once finally submitted, particulars in certain specific fields may be changed only
-Download, save and print sufficient number of hard copies of the Confirmation Page of the: during the stipulated correction window period. After that, no communication in this
-Download, save and print sufficient number of hard copies of the Confirmation Page of the: regard would be entertained.
-The candidates are advised to ensure the following points before submitting the Online Application: Forms:
-(i) Whether they fulfill the prescribed eligibility conditions for the Test
-(; ii) That they have selected their gender viz. Male/Female/Third Gender correctly.
-(; iii) That they have selected their category viz General/General-EWS/OBC-NCL (Non-
-Creamy Layer)/SC/ST correctly.
-(; iv) That the Person with Benchmark Disability candidate has filled the relevant
-column in the Online Application Form correctly. Only PwBD candidates with
-Benchmark disabilities have to fill this column and the others have to leave it blank.
-(; v) Whether they have kept a Printout of Application Form (Confirmation Page) for their
-own record.
 
 [page 25]
 INFORMATION BULLETIN NEET (UG)-2026
@@ -829,13 +829,13 @@ iii. Permanent UDID is to be produced at the time of counselling for medical/phy
 assessment at designated centres for claiming the category.
 iv. Category Certificate- Candidates have been advised that Category certificate
 (EWS/SC/ST/OBC-NCL) is updated and valid.
-20
 NTA reserves the right for verification of the candidate’s details and photographs.: Candidates are advised to update their details on Aadhaar Card with their recent
 NTA reserves the right for verification of the candidate’s details and photographs.: Photograph, Name, Date of Birth, Gender, Address etc. (for updation in Aadhaar, please
 NTA reserves the right for verification of the candidate’s details and photographs.: follow UIDAI Guidelines).
 NTA reserves the right for verification of the candidate’s details and photographs.: Usage of Data and Information: NTA/Government of India can use the data provided by
 NTA reserves the right for verification of the candidate’s details and photographs.: the End Users (test taker in this case) for internal purpose(s) including training, research
 NTA reserves the right for verification of the candidate’s details and photographs.: and development, analysis, and other permissible purposes (s).
+20
 
 [page 26]
 INFORMATION BULLETIN NEET (UG)-2026
@@ -851,6 +851,11 @@ Zoology). The question paper will consist of 180 compulsory questions which must
 attempted by the candidates in 180 minutes.
 (As per Letter CDN-20011/289/2024-Cordination-NMC dated 05.12.2025)
 The pattern for the NEET (UG) - 2026 is as under :
+Number of: Questions
+Subject: Physics; Type of Questions: MCQ (Multiple Choice Questions) with four options and single correct answer/best option.; Duration: 02:00 PM to 05:00 PM; 45; Marks: 180
+Subject: Chemistry; 45; Marks: 180
+Subject: Biology (Botany & Zoology); 90; Marks: 360
+Subject: Total; 180; Marks: 720
 3 IMPORTANT POINTS TO NOTE:
 To answer a question, the candidate needs to choose one option corresponding to the correct
 answer or the most appropriate answer. Marking will be done as per following criteria :
@@ -868,11 +873,6 @@ a Question is dropped then all candidates who have appeared will be given
 four marks (+4) irrespective of the fact whether the question has been
 attempted or not attempted by the candidate.
 21
-Number of: Questions
-Subject: Physics; Type of Questions: MCQ (Multiple Choice Questions) with four options and single correct answer/best option.; Duration: 02:00 PM to 05:00 PM; 45; Marks: 180
-Subject: Chemistry; 45; Marks: 180
-Subject: Biology (Botany & Zoology); 90; Marks: 360
-Subject: Total; 180; Marks: 720
 
 [page 27]
 INFORMATION BULLETIN NEET (UG)-2026
@@ -888,6 +888,7 @@ i. NEET (UG) -2026 is being conducted in English, Hindi, Assamese, Bengali,
 Gujarati, Kannada, Malayalam, Marathi, Odia, Punjabi, Tamil, Telugu and Urdu
 mediums.
 Candidates can opt for a Question Paper in any one of the following 13 mediums:
+Assamese: Marathi; Bengali: Odia; English: Punjabi; Gujarati: Tamil; Hindi: Telugu; Kannada: Urdu
 ii.
 Option of medium of Question Paper should be carefully chosen while filling
 in the Application Form. The option once chosen cannot be changed.
@@ -908,15 +909,10 @@ viii. Candidates qualifying for NEET (UG) – 2026 would be eligible for All Ind
 and other quotas under the State Governments/Institutes, irrespective of the
 medium of the examination, subject to other eligibility criteria.
 22
-Assamese: Marathi; Bengali: Odia; English: Punjabi; Gujarati: Tamil; Hindi: Telugu; Kannada: Urdu
 
 [page 28]
 INFORMATION BULLETIN NEET (UG)-2026
 ix. Option of Question Paper medium will be available as per the following table only:
-The option of medium for Question Paper should be exercised carefully while filling
-up the Application Form online. Option of medium once chosen cannot be changed
-at a later stage.
-23
 S.: No.; Medium of: Question Paper
 S.: 1.; Medium of: English; Examination Centers in India and Outside India
 2.; S.: 2.; Medium of: English and; Examination Centres: Examination Centres in India; Examination Centres in India
@@ -944,6 +940,10 @@ Medium of: and Tamil; Andaman & Nicobar Islands
 Medium of: and Telugu
 13.; Medium of: English, Hindi; Examination Centres: Examination Centres in India
 Medium of: and Urdu
+The option of medium for Question Paper should be exercised carefully while filling
+up the Application Form online. Option of medium once chosen cannot be changed
+at a later stage.
+23
 
 [page 29]
 INFORMATION BULLETIN NEET (UG)-2026
@@ -982,11 +982,11 @@ is less than a certain minimum, candidates may be allotted Centre in another cit
 irrespective of the city opted by the candidates for appearing in the examination.
 xii. Allotment of Centres will be done mostly in one of the preferred cities of the candidates
 and there will be no human intervention.
-24
 Though every effort will be made to allot a Centre in one of the cities selected by: the candidate, the NTA reserves the right to allot a centre in a city other than the
 Though every effort will be made to allot a Centre in one of the cities selected by: candidate’s choice.
 Though every effort will be made to allot a Centre in one of the cities selected by: Note: All effort will be made by NTA to consider the comfort and convenience of
 Though every effort will be made to allot a Centre in one of the cities selected by: candidates, including PwBD/PwD Candidates while allotting Centres.
+24
 
 [page 30]
 INFORMATION BULLETIN NEET (UG)-2026
@@ -1001,6 +1001,9 @@ which mandates that:
 i) He/She has completed the age of 17 years as on or before 31st December of the year
 that the candidate shall be appearing for NEET-UG examination.
 ii) Accordingly, the lower age limit shall be as under:
+For Candidates of SC/ST/OBC-NCL/PwBD/PwD
+Category
+born on or before: 31.12.2009
 iii) Upper age limit: (As per Letter No. U-11022/2/2022-UGMEB, dated 09 March 2022
 received from National Medical Commission (NMC), Under Graduate Medical
 Education Board (UGMEB) regarding the upper age limit) there is no upper age
@@ -1028,9 +1031,6 @@ Citizenship are given in Appendix – VI and Appendix – VII. Foreign nationals
 confirm their eligibility from the competent state authorities and counselling authorities,
 as the case may be.
 25
-For Candidates of SC/ST/OBC-NCL/PwBD/PwD
-Category
-born on or before: 31.12.2009
 
 [page 31]
 INFORMATION BULLETIN NEET (UG)-2026
@@ -1049,13 +1049,12 @@ As per approval conveyed by the NMC (As per Letter CDN-20011/289/2024-Cordinatio
 NMC UGSection dated 28.01.2026)
 To be eligible for NEET (UG) – 2026, candidates need to refer to the following table for
 qualifying examination criteria.
-26
 CODE: 01: OR
 CODE: 01: CODE: 02; A candidate who is appearing in the qualifying examination, whose 12th result is awaited, may apply and appear in the test but he/she shall not be eligible for admission to the Undergraduate Medical Courses if he/she does not pass the qualifying examination at the time of first round of Counseling. Candidates who have undertaken study of the requisite subjects i.e. Physics, Chemistry, Biology / Biotechnology along with English even as additional subjects after passing Class 12th from duly recognized boards by the concerned Govt. such candidates shall be permitted to appear in NEET-UG Test and resultantly also be eligible for grant of Eligibility Certificate as per Public Notice dated 22.11.2023. However, their candidature will be considered only if they provide documentary evidence of having passed the qualifying Examination with the required subjects.: The Higher/Senior Secondary Examination or the Indian School Certificate Examination which is equivalent to class 12 Higher/Senior Secondary Examination after a period of 12 years of study, the study of the requisite subjects i.e. Physics, Chemistry, Biology / Biotechnology along with English even as additional subjects after passing Class 12th from duly recognized boards by the concerned Govt. (which shall include practical tests in these subjects) and Mathematics or any other elective subject with English at a level not less than the core course for English as prescribed by the National Council of Educational Research and Training after the introduction of the 10+2+3 educational structure as recommended by the National Committee on Education. Public Notice dated 22.11.2023 (Para-7), consequent to the introduction of NEP and various legal issues, further adds that: The National Medical Commission in its meeting held on 14.06.2023 after detailed deliberations while taking into consideration the NEP, which permits great extent of flexibility in the study of various subjects in Class 12th, decided that the previous approach of the erstwhile Medical Council of India needs to be
+26
 
 [page 32]
 INFORMATION BULLETIN NEET (UG)-2026
-27
 OR
 CODE: 03; revisited by permitting candidates to undertaken study of the requisite subjects (Physics, Chemistry, Biology / Biotechnology alongwith English) even as additional subjects after passing Class 12th from boards duly recognized by the concerned Govt. Such candidates shall be permitted to appear in NEET-UG Test and resultantly also be eligible for grant of Eligibility Certificate. If the institute has to consider an examination of an Indian University or of a foreign/university to be equivalent to the Class 12 under intermediate science examination, the candidates shall have to produce a certificate from the concerned Indian University/Association of Indian Universities to the effect that the examination passed by him/her is considered to be equivalent to the class 12 under intermediate science examination.: The Intermediate/Pre-degree Examination in Science of an Indian University/Board or other recognized examining body with Physics, Chemistry, Biology /Biotechnology (which shall include practical test in these subjects) and also English as a compulsory subject.
 OR
@@ -1066,14 +1065,10 @@ OR
 CODE: 06; revisited by permitting candidates to undertaken study of the requisite subjects (Physics, Chemistry, Biology / Biotechnology alongwith English) even as additional subjects after passing Class 12th from boards duly recognized by the concerned Govt. Such candidates shall be permitted to appear in NEET-UG Test and resultantly also be eligible for grant of Eligibility Certificate. If the institute has to consider an examination of an Indian University or of a foreign/university to be equivalent to the Class 12 under intermediate science examination, the candidates shall have to produce a certificate from the concerned Indian University/Association of Indian Universities to the effect that the examination passed by him/her is considered to be equivalent to the class 12 under intermediate science examination.: B.Sc. Examination of an Indian University provided that he/she has passed the B.Sc. Examination with not less than two of the subjects Physics, Chemistry, Biology (Botany, Zoology)/Biotechnology and further that he/ she has passed the earlier qualifying examination with Physics, Chemistry, Biology, and English.
 OR
 CODE: 07; revisited by permitting candidates to undertaken study of the requisite subjects (Physics, Chemistry, Biology / Biotechnology alongwith English) even as additional subjects after passing Class 12th from boards duly recognized by the concerned Govt. Such candidates shall be permitted to appear in NEET-UG Test and resultantly also be eligible for grant of Eligibility Certificate. If the institute has to consider an examination of an Indian University or of a foreign/university to be equivalent to the Class 12 under intermediate science examination, the candidates shall have to produce a certificate from the concerned Indian University/Association of Indian Universities to the effect that the examination passed by him/her is considered to be equivalent to the class 12 under intermediate science examination.: Any other examination which in scope and standard (Last 02 years of 10+2 Study comprising of Physics, Chemistry and Biology/Biotechnology; which shall include practical test in these subjects) is found to be equivalent to the Intermediate Science Examination of an Indian University/Board, taking Physics, Chemistry and Biology/Biotechnology including practical tests in each of these subjects and English.
+27
 
 [page 33]
 INFORMATION BULLETIN NEET (UG)-2026
-Note:
-• The candidates who have studied from the Foreign/International Board should ensure
-that the qualifying examination passed by them is, in scope and standard, as explained
-in CODE: 07.
-28
 NOTE: Due to the COVID outbreak, no examinations were conducted for 2021 batch of: Class 10 (Tamil Nadu State Board). Accordingly, no marks were given in the marksheet
 NOTE: Due to the COVID outbreak, no examinations were conducted for 2021 batch of: and ‘pass’ is printed in all subjects with a disclaimer – “As per G.O. (Ms) No. 48, School
 NOTE: Due to the COVID outbreak, no examinations were conducted for 2021 batch of: Education (G.E.) department dated: 25.02.2021, all candidates who studied SSLC in the
@@ -1083,6 +1078,11 @@ NOTE: Due to the COVID outbreak, no examinations were conducted for 2021 batch o
 NOTE: Due to the COVID outbreak, no examinations were conducted for 2021 batch of: Board of School Examination (Sec.), the Result Mode field will be disabled and the
 NOTE: Due to the COVID outbreak, no examinations were conducted for 2021 batch of: associated fields for Marks/CGPA will be invisible for Tamil Nadu State Board
 NOTE: Due to the COVID outbreak, no examinations were conducted for 2021 batch of: candidates who have passed their Class 10 in year 2021
+Note:
+• The candidates who have studied from the Foreign/International Board should ensure
+that the qualifying examination passed by them is, in scope and standard, as explained
+in CODE: 07.
+28
 
 [page 34]
 INFORMATION BULLETIN NEET (UG)-2026
@@ -1124,11 +1124,12 @@ other norms /applicable regulations/guidelines/ rules. The NEET (UG) - 2026 data
 will also be used for admissions to BVSc & AH courses under the 15% quota of VCI
 in recognized Veterinary Colleges. However, the Council has to approach the MCC
 of DGHS, MoHFW in order to obtain the said data of results.
-29
 Note: Military Nursing Service (MNS) aspirants seeking admission to B.Sc: Nursing Course being conducted at Armed Forces Medical Service Hospitals
+29
 
 [page 35]
 INFORMATION BULLETIN NEET (UG)-2026
+for the year 2026 are required to qualify NEET. The NEET score will be used for: shortlisting for selection to the four year B.Sc Nursing course.
 D. During counselling, the eligibility criteria, self-declarations, all the uploaded
 documents, etc. of the eligible candidates shall be verified as per norms specified
 by the respective authorities and/or Medical / Dental Colleges.
@@ -1136,6 +1137,7 @@ E. AACCC (All-India Ayush Central Counselling Committee) shall be the counsellin
 authority for AIQ with respect to BAMS, BUMS and BSMS courses under NCISM.
 AACCC shall also be the Counselling Authority for AIQ with respect to BHMS under
 NCH.
+NTA does not have any responsibility towards the correctness/genuinity of: the uploaded information/documents during the application process.
 F. An All India Merit List of the qualified candidates shall be prepared based on All India
 Rank in the Merit List of the NEET (UG) - 2026 and candidates shall be admitted to
 Undergraduate Medical Courses from the said list only, with existing reservation policy.
@@ -1165,8 +1167,6 @@ aspiring for admission to MBBS / BDS Courses in such Universities/ Institutions
 based upon their All India Rank (AIR) in NEET (UG) - 2026, shall have to register
 on the MCC website after the declaration of NEET (UG) - 2026 Result. The
 30
-for the year 2026 are required to qualify NEET. The NEET score will be used for: shortlisting for selection to the four year B.Sc Nursing course.
-NTA does not have any responsibility towards the correctness/genuinity of: the uploaded information/documents during the application process.
 
 [page 36]
 INFORMATION BULLETIN NEET (UG)-2026
@@ -1175,6 +1175,8 @@ registered candidates will be forwarded to AFMC authorities for conducting
 counselling at their end.
 ii. Admission to AFMC, Pune shall be subject to the norms prescribed by the
 Directorate General of Armed Forces Medical Services, Ministry of Defence,
+Pune may visit the official website of the Armed Forces Medical Services i.e.,
+www.afmcdg1d.gov.in.The shortlisted candidates
 second-stage Screening Test conducted by AFMC. Candidates are advised to
 contact AFMC for further and exact details. MCC of DGHS will do only the
 registration part of the counselling. Further, allotment process will be done by AFMC
@@ -1210,8 +1212,6 @@ Counselling under any circumstances. The data entered by the candidate at the
 time of registration on NTA portal will be shared with MCC as prepopulated and will
 be used for counselling purposes.
 31
-Pune may visit the official website of the Armed Forces Medical Services i.e.,
-www.afmcdg1d.gov.in.The shortlisted candidates
 
 [page 37]
 INFORMATION BULLETIN NEET (UG)-2026
@@ -1394,6 +1394,13 @@ information, in order to avail the benefit of reservation, then such a candidate
 INFORMATION BULLETIN NEET (UG)-2026
 be excluded from all admission processes. In case such a candidate has already
 been given admission, the admission shall stand cancelled.
+Notes:: 1. The benefit of reservation for admission shall be given only to those
+Notes:: classes/castes/tribes which are in the respective Central List published by the
+Notes:: Government of India from time to time.
+Notes:: 2. The benefit of reservation will be given only to those castes and tribes that are
+Notes:: mentioned in the respective central list of corresponding states published by the
+Notes:: Government of India (websites: http://socialjustice.nic.in and
+Notes:: https://ncst.nic.in/).
 6. Reservation in Central Institutes / Universities
 The reservation policy of the Government of India is applicable to NEET (UG) Examination.
 According to this, in the Central Universities and Institutions, 10% of the seats are reserved
@@ -1426,13 +1433,6 @@ in a medical course under PwBD Quota. The aforesaid Certificate shall be to asce
 whether a candidate can apply to NTA for appearing in NEET (UG) - 2026 under the
 PwBD Quota only.
 36
-Notes:: 1. The benefit of reservation for admission shall be given only to those
-Notes:: classes/castes/tribes which are in the respective Central List published by the
-Notes:: Government of India from time to time.
-Notes:: 2. The benefit of reservation will be given only to those castes and tribes that are
-Notes:: mentioned in the respective central list of corresponding states published by the
-Notes:: Government of India (websites: http://socialjustice.nic.in and
-Notes:: https://ncst.nic.in/).
 
 [page 42]
 INFORMATION BULLETIN NEET (UG)-2026
@@ -1730,7 +1730,6 @@ signatures shown in the Admit Card and Confirmation Page, the candidate may imme
 approach the Help Line between 10:00 AM and 5:00 PM. In such cases, candidates would
 appear in the Examination with the already downloaded Admit Card. However, NTA will
 take necessary action to make corrections in the record later.
-44
 Note:: a. The candidate may note that Admit Card will not be sent by post.
 Note:: b. In no case, the duplicate Admit Card for NEET (UG)-2026 would be issued at the
 Note:: Examination Centres.
@@ -1742,6 +1741,7 @@ Note:: incomplete for any reasons (including indistinct/ doubtful photographs/un
 Note:: Applications) or who do not fulfill the eligibility criteria for the examination.
 Note:: f. Issue of Admit Card, however, shall not necessarily mean acceptance of eligibility
 Note:: which shall be further scrutinized at subsequent stages of the admission process
+44
 
 [page 50]
 INFORMATION BULLETIN NEET (UG)-2026
@@ -1851,6 +1851,20 @@ test. No candidate shall be allowed to enter the Examination Centre after 1:30 P
 candidates must ensure that they leave home well in advance considering all facts like traffic,
 location of the Centre, weather conditions, etc. Candidates are expected to take their seats
 immediately after the opening of the Examination Hall.
+Date of Examination: • Timing and Duration of Examination; 02.00 PM to 05.00 PM (Indian Standard
+Time)
+(3 hours)
+Date of Examination: • Reporting/Entry time at Centre; 03 May 2026 (Sunday): 11:00 AM
+Date of Examination: • Last Entry to the Examination Centre; 03 May 2026 (Sunday): 01.30 PM
+• Announcement of Important Instructions; 03 May 2026 (Sunday): 01.30 PM to 01.45 PM
+and Checking of Admit Cards by the
+Invigilator
+• Distribution of Test Booklet by the; 03 May 2026 (Sunday): 01.45 PM
+Invigilator
+• Writing of particulars on the Test Booklet; 03 May 2026 (Sunday): 01.50 PM
+by the Candidate
+Date of Examination: • Test Commences; 03 May 2026 (Sunday): 02.00 PM
+Date of Examination: • Test Concludes; 03 May 2026 (Sunday): 05.00 PM*
 * (06:00 PM for eligible PwD/PwBD candidates)
 2. The candidate must show, on-demand, the Admit Card for admission in the Examination Hall.
 A candidate who does not possess a valid Admit Card shall not be allowed to enter the
@@ -1866,21 +1880,6 @@ under any circumstances.
 6. Candidates must bring ONLY the following documents on the day of examination at the
 test centre. Candidates who will not bring these will not be allowed to sit in the
 examination.
-47
-Date of Examination: • Timing and Duration of Examination; 02.00 PM to 05.00 PM (Indian Standard
-Time)
-(3 hours)
-Date of Examination: • Reporting/Entry time at Centre; 03 May 2026 (Sunday): 11:00 AM
-Date of Examination: • Last Entry to the Examination Centre; 03 May 2026 (Sunday): 01.30 PM
-• Announcement of Important Instructions; 03 May 2026 (Sunday): 01.30 PM to 01.45 PM
-and Checking of Admit Cards by the
-Invigilator
-• Distribution of Test Booklet by the; 03 May 2026 (Sunday): 01.45 PM
-Invigilator
-• Writing of particulars on the Test Booklet; 03 May 2026 (Sunday): 01.50 PM
-by the Candidate
-Date of Examination: • Test Commences; 03 May 2026 (Sunday): 02.00 PM
-Date of Examination: • Test Concludes; 03 May 2026 (Sunday): 05.00 PM*
 • A printed copy of Admit Card downloaded from NTA website with passport size: photograph (same as uploaded on the Application form pasted on it).
 • A printed copy of Admit Card downloaded from NTA website with passport size: • One passport size photograph (same as uploaded on the Online Application Form) for
 • A printed copy of Admit Card downloaded from NTA website with passport size: pasting on the specific space in the Attendance Sheet at Centre during NEET (UG) -
@@ -1891,6 +1890,7 @@ Date of Examination: • Test Concludes; 03 May 2026 (Sunday): 05.00 PM*
 • A printed copy of Admit Card downloaded from NTA website with passport size: License/Voter ID/Passport/Aadhaar Card /DigiLocker, APAAR ID.
 • A printed copy of Admit Card downloaded from NTA website with passport size: • Certificate of physical limitation to write and/or PwBD certificate issued by the Competent
 • A printed copy of Admit Card downloaded from NTA website with passport size: Authority, if claiming the relaxation under PwBD category.
+47
 
 [page 53]
 INFORMATION BULLETIN NEET (UG)-2026
@@ -2072,10 +2072,10 @@ regulations/guidelines/ rules. The NEET (UG) - 2026 data will also be used for a
 to BVSc & AH courses under the 15% quota of VCI in recognized Veterinary Colleges.
 However, the Council has to approach the MCC of DGHS, MoHFW in order to obtain the said
 data of results.
-52
 Note: Military Nursing Service (MNS) aspirants seeking admission to B.Sc Nursing: Course being conducted at Armed Forces Medical Service Hospitals for the year
 Note: Military Nursing Service (MNS) aspirants seeking admission to B.Sc Nursing: 2026 are required to qualify NEET. The NEET score will be used for shortlisting for
 Note: Military Nursing Service (MNS) aspirants seeking admission to B.Sc Nursing: selection to the four year B.Sc Nursing course.
+52
 
 [page 58]
 INFORMATION BULLETIN NEET (UG)-2026
@@ -2204,7 +2204,6 @@ INFORMATION BULLETIN NEET (UG)-2026
 Appendix-II
 State Medical Education Directorates & Offices where Counselling related information is
 available
-57
 The Deputy Director General/Assistant; 15% ALL INDIA QUOTA, CENTRAL INSTITUTIONS, ESIC, BHU & AMU, AFMC AND DEEMED UNIVERSITIES, COUNSELLING: Telephone No. : 011-69227405 Website : https://mcc.nic.in/ E-Mail ID : aiqpmt-mcc@nic.in
 Director General (ME),
 Directorate General of Health Services,
@@ -2268,10 +2267,10 @@ Sector-32, Chandigarh; Website : www.gmch.gov.in
 E-mail ID : dpgmchchd@gmch.gov.in
 Telephone No. : 011-69227405: Website : https://mcc.nic.in/
 Telephone No. : 011-69227405: E-Mail ID : aiqpmt-mcc@nic.in
+57
 
 [page 63]
 INFORMATION BULLETIN NEET (UG)-2026
-58
 CHHATTISGARH: The Director of Medical Education; Telephone No. : 0771-2972977
 CHHATTISGARH: Directorate of Medical Education; Fax No. : 0771-2234451
 CHHATTISGARH: Old Nurses Hostel, Mantralaya Complex,; Website : www.cgdme.in
@@ -2329,10 +2328,10 @@ dhsk76@gmail.com
 CHHATTISGARH: JHARKHAND
 CHHATTISGARH: The Controller of Examination; Telephone No. : 9264473891
 CHHATTISGARH: Jharkhand Combined Entrance; Fax No. : 0651-2230336
+58
 
 [page 64]
 INFORMATION BULLETIN NEET (UG)-2026
-59
 Competitive Examination Board,: Science & Technology Campus,
 Competitive Examination Board,: SirkhaToli, Namkum-Tupudana Road,
 Competitive Examination Board,: Namkum, Ranchi -834023
@@ -2372,6 +2371,7 @@ Competitive Examination Board,: Govt. of Mizoram,; Website : http://healthmizora
 Competitive Examination Board,: Mcdonald Hill, Zarkawt,; E-mail ID : director_htemz@yahoo.com
 Competitive Examination Board,: Aizawl, Mizoram
 Website : www.jceceb.jharkhand.gov.in: E-mail ID : jceceboard@gmail.com
+59
 
 [page 65]
 INFORMATION BULLETIN NEET (UG)-2026
@@ -2444,7 +2444,6 @@ INFORMATION BULLETIN NEET (UG)-2026
 [page 81]
 INFORMATION BULLETIN NEET (UG)-2026
 FREQUENTLY ASKED QUESTIONS (FAQs) related to the Syllabus of NEET (UG) – 2026
-76
 S.N; Question; Reply
 o
 1.; Where I can access the; NEET (UG) is a uniform entrance examination for
@@ -2472,6 +2471,7 @@ previous year?
 syllabus, it is written–“of an
 insect(Frog)”.But Frog is
 not an insect.
+76
 
 [page 82]
 INFORMATION BULLETIN NEET (UG)-2026
@@ -2488,7 +2488,6 @@ INFORMATION BULLETIN NEET (UG)-2026
 Appendix-V
 State/Union Territory Wise List of Examination Cities for National Eligibility cum Entrance Test
 (NEET-UG-2026)
-78
 S.: No; City: Code
 1; 1101; State / UT: Andaman & Nicobar Islands (UT); District: South Andaman; Exam City: Sri Vijaya Puram (Port Blair)
 2; 1211; State / UT: Andhra Pradesh; District: Guntur; Exam City: Amaravathi
@@ -2529,11 +2528,11 @@ S.: No; City: Code
 36; 1408; State / UT: Assam; District: Dhubri; Exam City: Dhubri
 37; 1409; State / UT: Assam; District: Goalpara; Exam City: Goalpara
 38; 1410; State / UT: Assam; District: Golaghat; Exam City: Golaghat
+78
 
 [page 84]
 INFORMATION BULLETIN NEET (UG)-2026
 39 1411 Assam Hailakandi Hailakandi
-79
 40: 41; 1412: 1413; Assam: Assam; Jorhat: Lakhimpur; Jorhat: North Lakhimpur
 40: 42; 1412: 1414; Assam: Assam; Jorhat: Nagaon; Jorhat: Nagaon
 40: 43; 1412: 1415; Assam: Assam; Jorhat: Nalbari; Jorhat: Nalbari
@@ -2577,11 +2576,11 @@ INFORMATION BULLETIN NEET (UG)-2026
 40: 81; 1412: 1504; Assam: Bihar; Jorhat: Madhubani; Jorhat: Madhubani
 40: 82; 1412: 1505; Assam: Bihar; Jorhat: Nalanda; Jorhat: Nalanda
 40: 83; 1412: 1506; Assam: Bihar; Jorhat: Sitamarhi; Jorhat: Sitamarhi
+79
 
 [page 85]
 INFORMATION BULLETIN NEET (UG)-2026
 84 1507 Bihar Vaishali Vaishali
-80
 85: 86; 1601: 1705; Chandigarh (UT): Chhattisgarh; Chandigarh: Balod; Chandigarh/Mohali/Panchkula: Balod
 85: 87; 1601: 1706; Chandigarh (UT): Chhattisgarh; Chandigarh: Bijapur; Chandigarh/Mohali/Panchkula: Bijapur
 85: 88; 1601: 1707; Chandigarh (UT): Chhattisgarh; Chandigarh: Dantewada; Chandigarh/Mohali/Panchkula: Dantewada
@@ -2624,11 +2623,11 @@ INFORMATION BULLETIN NEET (UG)-2026
 85: 125; 1601: 2226; Chandigarh (UT): Gujarat; Chandigarh: Navsari; Chandigarh/Mohali/Panchkula: Navsari
 85: 126; 1601: 2227; Chandigarh (UT): Gujarat; Chandigarh: Porbandar; Chandigarh/Mohali/Panchkula: Porbandar
 85: 127; 1601: 2228; Chandigarh (UT): Gujarat; Chandigarh: Surendranagar; Chandigarh/Mohali/Panchkula: Surendranagar
+80
 
 [page 86]
 INFORMATION BULLETIN NEET (UG)-2026
 128 2229 Gujarat Gir Somnath Veraval
-81
 129: 130; 2230: 2201; Gujarat: Gujarat; Tapi: Ahmedabad; Vyara: Ahmedabad
 129: 131; 2230: 2202; Gujarat: Gujarat; Tapi: Vallabhvidyanagar; Vyara: Anand
 129: 132; 2230: 2203; Gujarat: Gujarat; Tapi: Bhavnagar; Vyara: Bhavnagar
@@ -2672,11 +2671,11 @@ INFORMATION BULLETIN NEET (UG)-2026
 129: 170; 2230: 2402; Gujarat: Himachal Pradesh; Tapi: Shimla; Vyara: Shimla
 129: 171; 2230: 2505; Gujarat: Jammu & Kashmir; Tapi: Badgam/Budgam; Budgam (Badgam)
 129: 172; 2230: 2506; Gujarat: Jammu & Kashmir; Tapi: Kathua; Vyara: Kathua
+81
 
 [page 87]
 INFORMATION BULLETIN NEET (UG)-2026
 173 2507 Jammu & Kashmir Kupwara Kupwara
-82
 174: 175; 2508: 2509; Jammu & Kashmir: Jammu & Kashmir; Pulwama: Samba; Pulwama: Samba
 174: 176; 2508: 2510; Jammu & Kashmir: Jammu & Kashmir; Pulwama: Udhampur; Pulwama: Udhampur
 174: 177; 2508: 2501; Jammu & Kashmir: Jammu & Kashmir; Pulwama: Jammu; Pulwama: Jammu
@@ -2720,11 +2719,11 @@ INFORMATION BULLETIN NEET (UG)-2026
 174: 215; 2508: 2722; Jammu & Kashmir: Karnataka; Pulwama: Kodagu; Pulwama: Kodagu
 174: 216; 2508: 2723; Jammu & Kashmir: Karnataka; Pulwama: Kolar; Pulwama: Kolar
 174: 217; 2508: 2724; Jammu & Kashmir: Karnataka; Pulwama: Koppal; Pulwama: Koppal
+82
 
 [page 88]
 INFORMATION BULLETIN NEET (UG)-2026
 218 2725 Karnataka Mandya Mandya
-83
 219: 220; 2726: 2727; Karnataka: Karnataka; Raichur: Ramanagara; Raichur: Ramanagara
 219: 221; 2726: 2728; Karnataka: Karnataka; Raichur: Shimoga/Shivamogga; Raichur: Shivamoga (Shimoga)/Shivamogga
 219: 222; 2726: 2729; Karnataka: Karnataka; Raichur: Tumkur; Raichur: Tumakuru
@@ -2768,11 +2767,11 @@ Rural)
 219: 259; 2726: 3013; Karnataka: Madhya Pradesh; Raichur: Chhindwara; Raichur: Chhindwara
 219: 260; 2726: 3014; Karnataka: Madhya Pradesh; Raichur: Damoh; Raichur: Damoh
 219: 261; 2726: 3015; Karnataka: Madhya Pradesh; Raichur: Datia; Raichur: Datia
+83
 
 [page 89]
 INFORMATION BULLETIN NEET (UG)-2026
 262 3017 Madhya Pradesh Dewas Dewas
-84
 263: 264; 3018: 3019; Madhya Pradesh: Madhya Pradesh; Dhar: Guna; Dhar: Guna
 263: 265; 3018: 3020; Madhya Pradesh: Madhya Pradesh; Dhar: Hoshangabad; Narmadapuram (Hoshangabad)
 263: 266; 3018: 3021; Madhya Pradesh: Madhya Pradesh; Dhar: Khandwa; Dhar: Khandwa
@@ -2816,11 +2815,11 @@ INFORMATION BULLETIN NEET (UG)-2026
 263: 303; 3018: 3109; Madhya Pradesh: Maharashtra; Dhar: Latur; Dhar: Latur
 263: 304; 3018: 3110; Madhya Pradesh: Maharashtra; Dhar: Mumbai City; Dhar: Mumbai
 263: 305; 3018: 3111; Madhya Pradesh: Maharashtra; Dhar: Nagpur; Dhar: Nagpur
+84
 
 [page 90]
 INFORMATION BULLETIN NEET (UG)-2026
 306 3112 Maharashtra Nanded Nanded
-85
 307: 308; 3113: 3114; Maharashtra: Maharashtra; Nashik: Mumbai City; Nashik: Navi Mumbai
 307: 309; 3113: 3115; Maharashtra: Maharashtra; Nashik: Pune; Nashik: Pune
 307: 310; 3113: 3116; Maharashtra: Maharashtra; Nashik: Satara; Nashik: Satara
@@ -2864,11 +2863,11 @@ District
 307: 347; 3113: 3609; Maharashtra: Odisha; Nashik: Kalahandi; Bhawanipatna/ Kalahandi District
 307: 348; 3113: 3610; Maharashtra: Odisha; Nashik: Kendujhar (Keonjhar); Nashik: Kendujhar (Keonjhar)
 307: 349; 3113: 3611; Maharashtra: Odisha; Nashik: Koraput; Nashik: Jeypore (Odisha)
+85
 
 [page 91]
 INFORMATION BULLETIN NEET (UG)-2026
 350 3612 Odisha Malkangiri Malkangiri
-86
 351: 352; 3613: 3614; Odisha: Odisha; Gajapati: Kandhamal; Paralakhemundi (Gajapati): Phulbani (Kandhamal)
 351: 353; 3613: 3615; Odisha: Odisha; Gajapati: Rayagada; Paralakhemundi (Gajapati): Rayagada
 351: 354; 3613: 3616; Odisha: Odisha; Gajapati: Puri; Paralakhemundi (Gajapati): Puri
@@ -2911,11 +2910,11 @@ INFORMATION BULLETIN NEET (UG)-2026
 351: 391; 3613: 3922; Odisha: Rajasthan; Gajapati: Sawai Madhopur; Paralakhemundi (Gajapati): Sawai Madhopur
 351: 392; 3613: 3923; Odisha: Rajasthan; Gajapati: Sikar; Paralakhemundi (Gajapati): Sikar
 351: 393; 3613: 3924; Odisha: Rajasthan; Gajapati: Sirohi; Paralakhemundi (Gajapati): Sirohi
+86
 
 [page 92]
 INFORMATION BULLETIN NEET (UG)-2026
 394 3925 Rajasthan Sriganganagar Sriganganagar
-87
 395: 396; 3901: 3902; Rajasthan: Rajasthan; Ajmer: Bikaner; Ajmer: Bikaner
 395: 397; 3901: 3903; Rajasthan: Rajasthan; Ajmer: Jaipur; Ajmer: Jaipur
 395: 398; 3901: 3904; Rajasthan: Rajasthan; Ajmer: Jodhpur; Ajmer: Jodhpur
@@ -2959,11 +2958,11 @@ INFORMATION BULLETIN NEET (UG)-2026
 (Asifabad)
 395: 436; 3901: 4211; Rajasthan: Telangana; Ajmer: Bhupalapally; Ajmer: Bhupalapally
 395: 437; 3901: 4212; Rajasthan: Telangana; Ajmer: Jogulamba Gadwal; Ajmer: Gadwal
+87
 
 [page 93]
 INFORMATION BULLETIN NEET (UG)-2026
 438 4213 Telangana Jagtial Jagtial
-88
 439: 440; 4214: 4215; Telangana: Telangana; Jangaon: Bhadradri Kothagudem; Jangaon: Kothagudem
 439: 441; 4214: 4216; Telangana: Telangana; Jangaon: Mahabubabad; Jangaon: Mahabubabad
 439: 442; 4214: 4217; Telangana: Telangana; Jangaon: Mancherial; Jangaon: Mancherial
@@ -3006,11 +3005,11 @@ INFORMATION BULLETIN NEET (UG)-2026
 439: 479; 4214: 4436; Telangana: Uttar Pradesh; Jangaon: Gonda; Jangaon: Gonda
 439: 480; 4214: 4437; Telangana: Uttar Pradesh; Jangaon: Hapur (Panchsheel Nagar); Jangaon: Hapur (Panchsheel Nagar)
 439: 481; 4214: 4438; Telangana: Uttar Pradesh; Jangaon: Hardoi; Jangaon: Hardoi
+88
 
 [page 94]
 INFORMATION BULLETIN NEET (UG)-2026
 482 4439 Uttar Pradesh Hathras Hathras
-89
 483: 484; 4440: 4441; Uttar Pradesh: Uttar Pradesh; Jalaun: Jaunpur; Jalaun (Orai): Jaunpur
 483: 485; 4440: 4442; Uttar Pradesh: Uttar Pradesh; Jalaun: Kaushambi; Jalaun (Orai): Kaushambi
 483: 486; 4440: 4443; Uttar Pradesh: Uttar Pradesh; Jalaun: Kushinagar; Jalaun (Orai): Kushinagar
@@ -3054,11 +3053,11 @@ INFORMATION BULLETIN NEET (UG)-2026
 483: 524; 4440: 4507; Uttar Pradesh: Uttarakhand; Jalaun: Tehri Garhwal; Jalaun (Orai): New Tehri
 483: 525; 4440: 4508; Uttar Pradesh: Uttarakhand; Jalaun: Pantnagar; Jalaun (Orai): Pantnagar
 483: 526; 4440: 4509; Uttar Pradesh: Uttarakhand; Jalaun: Pauri Garhwal; Jalaun (Orai): Pauri Garhwal
+89
 
 [page 95]
 INFORMATION BULLETIN NEET (UG)-2026
 527 4512 Uttarakhand Pitthoragarh Pitthoragarh
-90
 528: 529; 4510: 4513; Uttarakhand: Uttarakhand; Udham Singh Nagar: Uttarkashi; Udham Singh Nagar: Uttarkashi
 528: 530; 4510: 4501; Uttarakhand: Uttarakhand; Udham Singh Nagar: Dehradun; Udham Singh Nagar: Dehradun
 528: 531; 4510: 4502; Uttarakhand: Uttarakhand; Udham Singh Nagar: Haldwani; Udham Singh Nagar: Haldwani
@@ -3097,6 +3096,7 @@ INFORMATION BULLETIN NEET (UG)-2026
 528: 564; 4510: 9905; Uttarakhand: Outside India; Udham Singh Nagar: Colombo; Udham Singh Nagar: Colombo
 528: 565; 4510: 9908; Uttarakhand: Outside India; Udham Singh Nagar: Kuala Lampur; Udham Singh Nagar: Kuala Lampur
 528: 566; 4510: 9909; Uttarakhand: Outside India; Udham Singh Nagar: Lagos; Udham Singh Nagar: Lagos
+90
 
 [page 96]
 INFORMATION BULLETIN NEET (UG)-2026
@@ -3115,8 +3115,8 @@ Resident Indians (NRIs).
 This certificate is issued for his Son/ Daughter __________________________, for seeking admission in
 India under NRI Quota.
 The validity of this Certificate is for six months only.
-91
 PLACE: DATE : | SIGNATURE : NAME : DESIGNATION: SEAL : (OF THE ISSUING AUTHORITY)
+91
 
 [page 97]
 INFORMATION BULLETIN NEET (UG)-2026
@@ -3154,7 +3154,6 @@ Account / Wallet to which the concerned UPI is linked.
 Prescribed Examination Fee (please see the Information at a Glance) can be paid through
 any Bank/Payment Gateway in any Payment Mode [service/processing charges per
 transaction and GST applicable thereon @ 18 % are to be borne by the candidate].
-93
 S. N o: 1; Mode of Paymen t: Net Banking; HDFC Bank: HDFC; NIL Charge; State Bank of India: SBI; Rs 5.00+G ST; Canara Bank: Other Banks (Including Canara Bank); Rs.13 + GST; ICICI Bank: ICICI; NIL Charge
 HDFC Bank: Other Banks; NIL Charge; State Bank of India: Other Banks; Canara Bank: HDFC, ICICI, SBI, AXIS; Rs.17 + GST; ICICI Bank: Other Banks; 4.00 + GST
 S. N o: 2; Mode of Paymen t: Debit Cards; HDFC Bank: HDFC or Other Banks; Transacti on up to Rs 2000/-; 0 %; State Bank of India: NIL Charge; Canara Bank: Visa/Mast er; Transacti on up to Rs.2000/- 0.40% + GST; ICICI Bank: ICICI or Other Banks; Transacti on upto Rs 2000/-; 0 %
@@ -3164,6 +3163,7 @@ S. N o: 3; Mode of Paymen t: Credit Cards; HDFC Bank: Domestic; NIL Charge; Stat
 HDFC Bank: Internation al; NIL Charge; State Bank of India: Internatio nal; 3.50% of Fee+ GST (Minimu m Rs 11/-); ICICI Bank: Internatio nal; 2.35%of Transaction value
 S. N o: 4; Mode of Paymen t: Unified Payment Interface (UPI); HDFC Bank: NIL Charge; State Bank of India: NIL Charge; Canara Bank: Unified Payment Interface (UPI); NIL Charge; ICICI Bank: ICICI or other banks; Transacti on upto Rs 2000/-; 0 %
 Transacti on above Rs 2000/-; 0 % + GST
+93
 
 [page 99]
 INFORMATION BULLETIN NEET (UG)-2026
@@ -3172,25 +3172,25 @@ Application is not generated after fee payment (completion of Step 3) the candid
 contact the helpline number/email of the concerned Bank/Payment Gateway Integrator, as
 mentioned below:-
 (a) If Paying through State Bank of India (SBI):
+Level: 1; Name: Helpdesk3; Email ID: sbi.00727@sbi.co.in; Contact Number: 011-26391804
+Level: 2; Name: Customer Care; Email ID: agmcustomer.Ihodel@sbi.co.in; Contact Number: 1800112211
+Level: 4; Name: Through SMS; Email ID: UNHAPPY (add text); Contact Number: 8008202020
 (b) If Paying through Canara Bank:
+Level: 1; Name: Helpdesk; Email ID: pgsupport@billdesk.com; dssrosdel@canarabank.com; tmcodel@canarabank.com; cb0268@canarabank.com;
+Level: 2; Name: Complaint Management Services; Email ID: mailto:genadmnronoida@canarabank.com pgsupport@billdesk.com dssrosdel@canarabank.com; tmcodel@canarabank.com; cb0268@canarabank.com
+Level: 3; Name: Customer Care; Email ID: pgsupport@billdesk.com dssrosdel@canarabank.com; tmcodel@canarabank.com; cb0268@canarabank.com
 (c) If Paying through HDFC Bank:
+Level: 1; Name: PGService; Email ID: pg.service@hdfcbank.com
+Level: 2; Name: Pradeep Yadav; Email ID: pradeep.yadav10@hdfcbank.com; Contact Nu: 9625622301
+Level: 3; Name: Vivek Chandra; Email ID: vivek.chandra@hdfcbank.com; Contact Nu: 7838748226
 (d) If Paying through ICICI Bank:
+Level: 1.; Name: Customer support Helpline number (9AM to 6PM); Email ID: pgsupport.ind@worldline.com; Contact Nu: 1800222884 (Pls select option 3)
 (e) NTA Helpdesk Contact details (in case the payment related issues are not resolved
 through the above-mentioned Helplines of the concerned Bank/Payment Gateway
 Integrator):
 Email: neetug2026@nta.ac.in
 Phone No.: 011-40759000
 94
-Level: 1; Name: Helpdesk3; Email ID: sbi.00727@sbi.co.in; Contact Number: 011-26391804
-Level: 2; Name: Customer Care; Email ID: agmcustomer.Ihodel@sbi.co.in; Contact Number: 1800112211
-Level: 4; Name: Through SMS; Email ID: UNHAPPY (add text); Contact Number: 8008202020
-Level: 1; Name: Helpdesk; Email ID: pgsupport@billdesk.com; dssrosdel@canarabank.com; tmcodel@canarabank.com; cb0268@canarabank.com;
-Level: 2; Name: Complaint Management Services; Email ID: mailto:genadmnronoida@canarabank.com pgsupport@billdesk.com dssrosdel@canarabank.com; tmcodel@canarabank.com; cb0268@canarabank.com
-Level: 3; Name: Customer Care; Email ID: pgsupport@billdesk.com dssrosdel@canarabank.com; tmcodel@canarabank.com; cb0268@canarabank.com
-Level: 1; Name: PGService; Email ID: pg.service@hdfcbank.com
-Level: 2; Name: Pradeep Yadav; Email ID: pradeep.yadav10@hdfcbank.com; Contact Nu: 9625622301
-Level: 3; Name: Vivek Chandra; Email ID: vivek.chandra@hdfcbank.com; Contact Nu: 7838748226
-Level: 1.; Name: Customer support Helpline number (9AM to 6PM); Email ID: pgsupport.ind@worldline.com; Contact Nu: 1800222884 (Pls select option 3)
 
 [page 100]
 INFORMATION BULLETIN NEET (UG)-2026
@@ -3295,14 +3295,14 @@ INFORMATION BULLETIN NEET (UG)-2026
 INFORMATION BULLETIN NEET (UG)-2026
 Appendix-X
 Important Points to Note
-109
 Candidates are required to go through the Information Bulletin carefully and acquaint: themselves with the following: -
 Candidates are required to go through the Information Bulletin carefully and acquaint: i. Candidates can apply for NEET (UG) - 2026 “Online” only. No offline application will be entertained. ii. Information Bulletin can be downloaded from the website www.nta.ac.in/, https://neet.nta.nic.in/ iii. Candidates must retain the following documents with them as reference for future correspondence: a) Printouts of the Confirmation Page of Online Application. b) Proof of fee paid (i.e. Bank transaction details supported by confirmation page). c) At least 4-6copies of identical passport size and 4-6 postcard size Photographs which were scanned and uploaded on the Online Application. d) Copy of the system generated Self Declaration in respect of candidates from U.T of J&K who have opted for seats under 15% All India Quota. iv. Candidates must ensure that mobile numbers, e-mail ID filled in the Online Application form are their own or their parents only. The NTA will communicate by SMS and/or e-mail on the given mobile number and e-mail ID respectively only. v. The NTA will not be responsible for non-receipt of the latest information due to incorrect mobile number, e-mail ID, and correspondence address filled in the Online Application Form. vi. The fee can be submitted through Online Mode i.e. Debit/ Credit card and Net- banking/UPI using State Bank of India/Canara Bank/ICICI Bank/HDFC Bank: ● Check the validity of the Debit/ Credit Card and keep it ready with you while logging on to the website for submitting the application form. The candidate should enter the information asked for and make payment through a Debit/ Credit Card. ● For using Net-banking/UPI, check the balance in your account and keep all credentials ready with you while logging on to the website for submitting an application form. Candidate should login with his/her credentials of Net-banking and make payment through Net-banking/UPI. vii. Final Submission of Online Application will remain incomplete and unsuccessful in case of failure to complete Step 3 of Online Application, i.e., non-payment of fee. Generation of the confirmation page confirms that the Application has been submitted successfully. The non-generation of confirmation page indicates that the process of payment of the fee has not been completed and thus application has not been submitted successfully. viii. Candidates must preserve the Admit Cards till their admission to Undergraduate Medical Courses. ix. Ensure that correct data is submitted in the online application. Any correction pertaining to the photograph and signature of the candidate will be intimated through e-mail/SMS and the same will be available in the candidate’s login account. Other permissible corrections can also be carried through log-in account only during the schedule fixed for the same. Candidates may ensure clear photographs and signatures are uploaded. Thereafter, no
+109
 
 [page 115]
 INFORMATION BULLETIN NEET (UG)-2026
-110
 request for correction(s) will be entertained except when the window for correction in all fields opens. x. The eligibility of the candidate will be determined on the last date of submission of the online Application Form. xi. NEET (UG) - 2026 will be held on 03 May 2026 (Sunday). xii. NEET (UG) - 2026 will be held in a single stage and would be an objective type test. xiii. Indian Nationals, Non-Resident Indians (NRIs), Overseas Citizens of India (OCI)/Foreign Nationals are eligible to appear in NEET (UG) - 2026. xiv. Only one application should be submitted by a candidate. xv. Particulars filled in Application Form need to be chosen carefully as options once exercised cannot be changed later including Examination Centre city and Medium of Question Paper except when the window for correction in all fields opens. xvi. Allotment of Centre is made by computer and there is no human intervention. Under no circumstances, the allotted Centre shall be changed by the NTA. xvii. The candidates can download Admit Card for the Examination from the website https://neet.nta.nic.in/ . xviii. The candidates can download the Result, Marks cum Rank Sheet from the website https://neet.nta.nic.in/. xix. For the latest updates, candidates must regularly visit the website https://neet.nta.nic.in/, https://www.mohfw.gov.in/&https://mcc.nic.in/for MBBS/BDS Courses and https://www.ayush.gov.in/&https://aaccc.gov.in/for BAMS/BSMS/BUMS/BHMS Courses and the websites of concerned States/Institutions till the completion of the final round of counselling. xx. Candidates should fill up the online form and pay the fee well in advance to avoid the last- minute rush on the server. No request regarding non-submission of application/fee (due to any reason) will be entertained. xxi. Candidates must note that mere deduction of fee from the bank account is not a proof of fee payment. The payment should be supported by an updated fee in the account of the candidate. The generation of confirmation page is the proof of successful submission of the Application Form. xxii. The result of the NEET (UG) - 2026 may be utilized by other entities of Central/State Governments for admission purposes in accordance with their rules and in consultation with the Ministry of Health and Family Welfare, Government of India. xxiii. Indian Citizens/ Overseas Citizens of India intending to pursue MBBS/ BDS from a foreign Medical / Dental Institute need to qualify for NEET (UG) - 2026.: Candidates are advised to regularly visit the NTA website for the latest updates. NTA will communicate all instructions through the website only.
+110
 
 [page 116]
 INFORMATION BULLETIN NEET (UG)-2026
@@ -3380,13 +3380,13 @@ of scribe.
 recruitment agencies as well as academic institutions and is valid upto __________ (it is valid for
 maximum period of six months or less as may be certified by the medical authority)
 Signature of Medical Authority
+(Signature & Name): Orthopedic/PMR specialist; (Signature & Name): Clinical Psychologist/Rehabilitation Psychologist/Psychiatrist/Special Educator; (Signature & Name): Neurologist (if available); (Signature & Name): Occupational therapist (if available); (Signature & Name): Other Expert, as nominated by the Chairperson (if any)
+(Signature & Name): (Signature & Name)
+(Signature & Name): Chief Medical Officer/Civil Surgeon/Chief District Medical Officer………Chairperson
 Name of Government Hospital/Health Care Centre with Seal
 Place:
 Date:
 116
-(Signature & Name): Orthopedic/PMR specialist; (Signature & Name): Clinical Psychologist/Rehabilitation Psychologist/Psychiatrist/Special Educator; (Signature & Name): Neurologist (if available); (Signature & Name): Occupational therapist (if available); (Signature & Name): Other Expert, as nominated by the Chairperson (if any)
-(Signature & Name): (Signature & Name)
-(Signature & Name): Chief Medical Officer/Civil Surgeon/Chief District Medical Officer………Chairperson
 
 [page 122]
 INFORMATION BULLETIN NEET (UG)-2026

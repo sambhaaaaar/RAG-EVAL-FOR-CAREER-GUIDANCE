@@ -76,7 +76,8 @@ def chunk_document(body):
     """Return a list of (page_number, chunk_text)."""
     parts = re.split(r"^\[page (\d+)\]$", body, flags=re.M)
     numbers = [int(n) for n in parts[1::2]]
-    pages = drop_headers([t.strip().splitlines() for t in parts[2::2]])
+    pages = drop_headers([[x for x in t.strip().splitlines() if "....." not in x]
+                          for t in parts[2::2]])
     chunks = [(number, chunk)
               for number, lines in zip(numbers, pages)
               for chunk in chunk_page("\n".join(lines))]

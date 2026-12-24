@@ -1,4 +1,7 @@
 """Convert one PDF to clean text, tagged with its source URL and date.
+
+Usage:
+    python scraping/clean_pdf.py data/raw/file.pdf --url https://...
 """
 import argparse
 from datetime import date
@@ -51,17 +54,18 @@ def convert(pdf_path, url, retrieved, out_dir):
         for number, page in enumerate(pdf.pages, start=1):
             tables = page.find_tables()
             boxes = [t.bbox for t in tables]
-            text = clean_lines(page.filter(outside(boxes)).extract_text() or "")
-            rows = [r for t in tables for r in table_to_rows(t.extract())]
+            # (distance from the top, text), so tables stay under their heading
+            blocks = [(line["top"], clean_lines(line["text"]))
+                      for line in page.filter(outside(boxes)).extract_text_lines()]
+            blocks += [(t.bbox[1], "\n".join(table_to_rows(t.extract())))
+                       for t in tables]
+            text = "\n".join(x for _, x in sorted(blocks, key=lambda b: b[0]) if x)
 
-            if not text and not rows:
+            if not text:
                 empty_pages.append(number)
                 continue
             out.append(f"\n[page {number}]")
-            if text:
-                out.append(text)
-            if rows:
-                out.append("\n".join(rows))
+            out.append(text)
 
     out_dir.mkdir(parents=True, exist_ok=True)
     out_path = out_dir / f"{pdf_path.stem}.txt"

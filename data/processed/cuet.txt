@@ -1,5 +1,5 @@
 source_url: https://cuet.nta.nic.in/
-retrieved: 2026-12-23
+retrieved: 2026-12-24
 file: cuet.pdf
 ---
 
@@ -27,7 +27,6 @@ Page |1
 [page 3]
 CUET(UG) 2026- INFORMATION BULLETIN
 Index
-Page |2
 CONTENT PAGE NO.: List of Abbreviations; 5
 CONTENT PAGE NO.: Important Information and Dates at a Glance; 6-12
 Chapter-1; Introduction; 13-14
@@ -58,10 +57,10 @@ CONTENT PAGE NO.: Chapter-8; Important instructions for the candidates; 25-26
 CONTENT PAGE NO.: Chapter-9; Unfair means practices and breach of examination rules; 27-28
 CONTENT PAGE NO.: 9.1; Definition; 27
 CONTENT PAGE NO.: 9.2; Punishment for Using Unfair Means practices; 28
+Page |2
 
 [page 4]
 CUET(UG) 2026- INFORMATION BULLETIN
-Page |3
 9.3: Chapter-10; Cancellation of Result: Barred Items and Dress Code; 28: 29
 9.3: 10.1; Cancellation of Result: Barred Items; 28: 29
 9.3: 10.2; Cancellation of Result: Dress Code; 28: 29
@@ -78,10 +77,10 @@ Page |3
 9.3: 13.2; Cancellation of Result: Weeding Out Rules; 28: 33
 9.3: 13.3; Cancellation of Result: Legal Jurisdiction; 28: 33
 9.3: 13.4; Cancellation of Result: RTI; 28: 33
+Page |3
 
 [page 5]
 CUET(UG) 2026- INFORMATION BULLETIN
-Page |4
 APPENDICES: S. No.; Appendi; x; Particulars; Page No.
 No.
 1.; I; List of Central Universities; 35-36
@@ -100,11 +99,11 @@ APPENDICES: 9.; IX; Certificate for person with specified disability covered und
 10.; X; Letter of Undertaking for using Own Scribe; 73
 APPENDICES: 11.; XI; Replica of the online Application Form of CUET (UG) – 2026; 74-94
 Page: No.
+Page |4
 
 [page 6]
 CUET(UG) 2026- INFORMATION BULLETIN
 LIST OF ABBREVIATIONS
-Page |5
 AIU; Computer Based Test: Association of Indian Universities
 CBT; Computer Based Test: Computer Based Test
 CU; Computer Based Test: Central University
@@ -127,6 +126,7 @@ UDID; Computer Based Test: Unique Disability ID
 UPI; Computer Based Test: Unified Payment Interface (UPI)
 UR; Computer Based Test: Unreserved
 UT; Computer Based Test: Union Territory
+Page |5
 
 [page 7]
 CUET(UG) 2026- INFORMATION BULLETIN
@@ -136,18 +136,6 @@ Important Dates and Fee Details for Common University Entrance Test (UG) - 2026:
 India and abroad for admission into the Undergraduate Programmes for all the Central
 Universities (CUs) and State/Participating Universities in India for the academic year 2026-27.
 2.
-3. Candidates may choose upto a maximum of five (05) subjects including languages and General
-Aptitude Test. Fees will be calculated based on the number of subjects chosen by the candidates.
-The following fee structure is applicable for CUET (UG) - 2026:
-*Other Backward Classes-Non Creamy Layer as per the central list of Other Backward Classes available on National
-Commission for Backward Classes (NCBC), Government of India website www.ncbc.nic.in. Only the candidates
-falling in this list may mention OBC in the Category Column. State list OBC candidates who are not in OBC-NCL
-(Central List) must choose General/Unreserved.
-**As per the OM No. 20013/01/2018-BC-II dated 17 January 2019, issued by the Ministry of Social
-Justice and Empowerment and the OM No. 12-4/2019-U1 dated 17.01.2019 of MoE (then MHRD)
-Department of Higher Education regarding the implementation of reservation for Economically
-Weaker Section (EWS) for admission in Central Educational Institutions.
-Page |6
 Online Submission of Application Form: Last date of successful transaction of fee through Credit/Debit Card/Net-Banking/UPI; 03-30 January 2026 (upto 11.50 PM): 31 January 2026 (upto 11.50 PM)
 Online Submission of Application Form: Correction in Particulars; 03-30 January 2026 (upto 11.50 PM): 02-04 February 2026 (upto 11.50 PM)
 Online Submission of Application Form: Announcement of the City of Examination; 03-30 January 2026 (upto 11.50 PM): To be announced later on the website
@@ -159,29 +147,27 @@ Keys
 Online Submission of Application Form: Website; 03-30 January 2026 (upto 11.50 PM): https://cuet.nta.nic.in
 Online Submission of Application Form: Declaration of Result on the NTA website; 03-30 January 2026 (upto 11.50 PM): To be announced later on the website
 Last date of successful transaction of fee: through Credit/Debit Card/Net-Banking/UPI
+3. Candidates may choose upto a maximum of five (05) subjects including languages and General
+Aptitude Test. Fees will be calculated based on the number of subjects chosen by the candidates.
+The following fee structure is applicable for CUET (UG) - 2026:
 Up to 03 Subjects; For each Additional Subject
 Category: General (UR); CUET (UG) - 2026: ₹ 1000/-; ₹ 400/- (each)
 OBC)- (NCL)* / EWS**; ₹ 900/-; ₹ 375/- (each)
 Category: SC/ST/PwD/PwBD/ Third gender; CUET (UG) - 2026: ₹ 800/-; ₹ 350/- (each)
 Centres outside India; ₹ 4500/-; ₹ 1800/- (each)
+*Other Backward Classes-Non Creamy Layer as per the central list of Other Backward Classes available on National
+Commission for Backward Classes (NCBC), Government of India website www.ncbc.nic.in. Only the candidates
+falling in this list may mention OBC in the Category Column. State list OBC candidates who are not in OBC-NCL
+(Central List) must choose General/Unreserved.
+**As per the OM No. 20013/01/2018-BC-II dated 17 January 2019, issued by the Ministry of Social
+Justice and Empowerment and the OM No. 12-4/2019-U1 dated 17.01.2019 of MoE (then MHRD)
+Department of Higher Education regarding the implementation of reservation for Economically
+Weaker Section (EWS) for admission in Central Educational Institutions.
+Page |6
 
 [page 8]
 CUET(UG) 2026- INFORMATION BULLETIN
 4. Broad features of CUET (UG) - 2026 are as follows:
-*Candidates may select the subjects based on the eligibility criteria for a programme of a desired
-university .
-i) List of Central Universitie is given in Appendix- I.
-ii) The list of Subjects offered under CUET (UG)-2026 examination is placed at Appendix-II.
-iii) The list of examination cities where the examination will be held may be seen at Appendix-III.
-iv) Candidates are requested to fill in the Application Form carefully. Corrections in only certain
-fields will be permitted during the correction window which will be notified at a later stage.
-v) Multiple Application Forms submitted by a candidate will not be accepted and will lead to
-the cancellation of his/her result.
-vi) The fee can be submitted only online through Net Banking/Credit Card/Debit Card/UPI.
-Processing charges and GST as applicable are chargeable from the candidate (in addition to the
-examination fee) by the concerned Bank/Payment Gateway Integrator. For details/procedure,
-please see Appendix-IV.
-Page |7
 Registration: Total subjects; Registration will be online at https://cuet.nta.nic.in: 37 (13 languages + 23 domain-specific subjects + 01 General Aptitude Test).
 Registration: Medium; Registration will be online at https://cuet.nta.nic.in: 13 Indian languages (Assamese, Bengali, English, Gujarati, Hindi, Kannada, Malayalam, Marathi, Punjabi, Odia, Tamil, Telugu, and Urdu)
 Registration: Syllabus; Registration will be online at https://cuet.nta.nic.in: Language Subjects: Language to be tested through reading comprehension (based on different types of passages–Factual, Literary, and Narrative), Literary Aptitude and Vocabulary Domain Subjects: As per NCERT syllabus General Aptitude Test: general knowledge, current affairs, general mental ability, numerical ability, quantitative reasoning (Simple application of basic mathematical concepts arithmetic/algebra geometry/mensuration/statistics), Logical and Analytical Reasoning
@@ -196,6 +182,20 @@ Registration: Shift; Registration will be online at https://cuet.nta.nic.in: The
 Candidates may choose upto a maximum of five (05) subjects: including languages and General Aptitude Test irrespective of the
 Candidates may choose upto a maximum of five (05) subjects: subjects opted in class XII.*
 Choice of Test: Paper
+*Candidates may select the subjects based on the eligibility criteria for a programme of a desired
+university .
+i) List of Central Universitie is given in Appendix- I.
+ii) The list of Subjects offered under CUET (UG)-2026 examination is placed at Appendix-II.
+iii) The list of examination cities where the examination will be held may be seen at Appendix-III.
+iv) Candidates are requested to fill in the Application Form carefully. Corrections in only certain
+fields will be permitted during the correction window which will be notified at a later stage.
+v) Multiple Application Forms submitted by a candidate will not be accepted and will lead to
+the cancellation of his/her result.
+vi) The fee can be submitted only online through Net Banking/Credit Card/Debit Card/UPI.
+Processing charges and GST as applicable are chargeable from the candidate (in addition to the
+examination fee) by the concerned Bank/Payment Gateway Integrator. For details/procedure,
+please see Appendix-IV.
+Page |7
 
 [page 9]
 CUET(UG) 2026- INFORMATION BULLETIN
@@ -375,8 +375,8 @@ out the mobile number and e-mail address. Candidates are also advised to use the
 and email address that are accessible to them (may be parent/ guardian). One mobile number
 and email address can be used for one Application Form only.
 For any queries/ clarifications, candidates can also Email/call at the NTA Helpdesk:
-Page |12
 Email ID: Contact Number; cuet-ug@nta.ac.in: 011- 40759000 / 011-69227700
+Page |12
 
 [page 14]
 CUET(UG) 2026- INFORMATION BULLETIN
@@ -452,6 +452,16 @@ form.
 ii) The Question Paper will be in both English and the language opted by the candidate. English
 version will prevail in the event of any difference of opinion.
 2.3. Scheme of Examination
+S. No.: 1.; Total; 37 (13 Indian languages + 23 domain-specific subjects + 01 General
+subjects; Aptitude Test).
+S. No.: 2.; Parameters: Choice of subject; CUET (UG) - 2026: Candidates may choose upto a maximum of five (05) subjects including languages and General Aptitude Test irrespective of the subjects opted in class XII.*
+S. No.: 3.; Mode of; CUET (UG) - 2026: Computer Based Test (CBT) mode
+the Exam
+S. No.: 4.; Parameters: Total Questions; CUET (UG) - 2026: 50 questions for each test papers. All Question are compulsory.
+5.; Duration; Duration for each test paper would be 60** minutes.
+S. No.: 6.; Parameters: Shift; CUET (UG) - 2026: The examination will be conducted in multiple shifts, depending on the number of Candidates and Subject choices.
+S. No.: 7.; Marking; Correct Answer: 05 marks (Five). There will be negative marking for
+Scheme; each incorrect answer of 01 (one) mark.
 *Candidates may select the subjects based on the eligibility criteria for a programme of a desired university.
 **Compensatory time for PwBD Candidates of 20 minutes for each hour.
 2.4. The pattern of Question Paper:
@@ -463,16 +473,6 @@ The list of Languages, Domain Specific Subjects and General Aptitude Test covere
 The detailed syllabus of CUET (UG)- 2026 is available on the website
 https://cuet.nta.nic.in/cuetug-2026-syllabus/.
 Page |15
-S. No.: 1.; Total; 37 (13 Indian languages + 23 domain-specific subjects + 01 General
-subjects; Aptitude Test).
-S. No.: 2.; Parameters: Choice of subject; CUET (UG) - 2026: Candidates may choose upto a maximum of five (05) subjects including languages and General Aptitude Test irrespective of the subjects opted in class XII.*
-S. No.: 3.; Mode of; CUET (UG) - 2026: Computer Based Test (CBT) mode
-the Exam
-S. No.: 4.; Parameters: Total Questions; CUET (UG) - 2026: 50 questions for each test papers. All Question are compulsory.
-5.; Duration; Duration for each test paper would be 60** minutes.
-S. No.: 6.; Parameters: Shift; CUET (UG) - 2026: The examination will be conducted in multiple shifts, depending on the number of Candidates and Subject choices.
-S. No.: 7.; Marking; Correct Answer: 05 marks (Five). There will be negative marking for
-Scheme; each incorrect answer of 01 (one) mark.
 
 [page 17]
 CUET(UG) 2026- INFORMATION BULLETIN
@@ -750,6 +750,10 @@ Page |23
 CUET(UG) 2026- INFORMATION BULLETIN
 CHAPTER – 7
 SCHEDULE OF EXAMINATION
+Date of Examination: Mode of Examination; 11-31 May 2026 (tentative): Computer Based Test (CBT) mode
+Date of Examination: Slot/shifts; 11-31 May 2026 (tentative): To be informed later
+Date of Examination: Timing of Examination; 11-31 May 2026 (tentative): To be notified later
+Date of Examination: Duration of Examination; 11-31 May 2026 (tentative): 60 minutes duration for each test paper.
 Note –*Compensatory time for PwD/PwBD Candidates of 20 minutes for a one-hour Examination will be
 given to those who are eligible for Scribe.
 7.1 The examination may be held on multiple shifts, depending on the number of candidates and
@@ -762,10 +766,6 @@ technical and administrative considerations.
 date or /shift will be entertained.
 7.5 Candidates have to report for the slot/s as per the time stated in their respective Admit Cards.
 Page |24
-Date of Examination: Mode of Examination; 11-31 May 2026 (tentative): Computer Based Test (CBT) mode
-Date of Examination: Slot/shifts; 11-31 May 2026 (tentative): To be informed later
-Date of Examination: Timing of Examination; 11-31 May 2026 (tentative): To be notified later
-Date of Examination: Duration of Examination; 11-31 May 2026 (tentative): 60 minutes duration for each test paper.
 
 [page 26]
 CUET(UG) 2026- INFORMATION BULLETIN
@@ -1101,7 +1101,6 @@ Page |34
 CUET(UG) 2026- INFORMATION BULLETIN
 Appendix – I
 List of Central Universities
-Page |35
 1; Aligarh Muslim University
 2; Assam University, Silchar
 S. No.: 3; Name of Central Universities: Babasaheb Bhimrao Ambedkar University
@@ -1131,25 +1130,10 @@ S. No.: 8; Central University Of Gujarat
 27; Mahatma Gandhi Antarrashtriya Hindi Vishwavidyalaya
 28; Mahatma Gandhi Central University
 S. No.: 29; Name of Central Universities: Manipur University
+Page |35
 
 [page 37]
 CUET(UG) 2026- INFORMATION BULLETIN
-* List of above universities are as per course mapping available as on 03.01.2026.
-Note:
-❖ CUET (UG) - 2026 is meant for admission to UG Programmes offered by Central Universities
-and other specified participating Institutions for the academic year 2026-27.
-❖ Details of Programmes / Courses offered by Universities along with their Eligibility Criteria
-are available on the respective University website.
-❖ Apart from the Central Universities, there are other participating Universities also which
-include State Government Universities, Autonomous Institutions, Private Universities and
-Deemed Universities etc. The details are available at the CUET (UG) portal. The list of
-participating universities is dynamic. Candidates are advised to regularly visit NTA website(s)
-www.nta.ac.in, https://cuet.nta.nic.in for the latest updates regarding the examination and
-participating universities.
-❖ Candidates are advised to keep visiting the NTA and University website to which they are
-applying, for the latest updates/public notices/notifications/ announcements to be issued
-from time to time regarding the CUET (UG) – 2026.
-Page |36
 S. No.: 30; Maulana Azad National Urdu University
 S. No.: 31; Name of Central Universities: Mizoram University
 32; Nagaland University
@@ -1170,13 +1154,28 @@ S. No.: 36; Rajiv Gandhi National Aviation University
 46; University Of Delhi
 47; University Of Hyderabad
 48; Visva-Bharati University
+* List of above universities are as per course mapping available as on 03.01.2026.
+Note:
+❖ CUET (UG) - 2026 is meant for admission to UG Programmes offered by Central Universities
+and other specified participating Institutions for the academic year 2026-27.
+❖ Details of Programmes / Courses offered by Universities along with their Eligibility Criteria
+are available on the respective University website.
+❖ Apart from the Central Universities, there are other participating Universities also which
+include State Government Universities, Autonomous Institutions, Private Universities and
+Deemed Universities etc. The details are available at the CUET (UG) portal. The list of
+participating universities is dynamic. Candidates are advised to regularly visit NTA website(s)
+www.nta.ac.in, https://cuet.nta.nic.in for the latest updates regarding the examination and
+participating universities.
+❖ Candidates are advised to keep visiting the NTA and University website to which they are
+applying, for the latest updates/public notices/notifications/ announcements to be issued
+from time to time regarding the CUET (UG) – 2026.
+Page |36
 
 [page 38]
 CUET(UG) 2026- INFORMATION BULLETIN
 Appendix – II
 List of Languages / Domain Subjects / General Aptitude Test under
 CUET(UG) – 2026
-Page |37
 Total Subjects: 37 i. Languages -13 ii.Domain-specific subjects-23 iii.General Aptitude Test-01 A maximum of 05 subjects/Languages can be opted A candidate may choose any subject / language as desired by the applicable University / Organization; Code: 101; Name: English
 102; Hindi
 Code: 103; Name: Assamese
@@ -1229,6 +1228,7 @@ Total Subjects: 37: language as desired
 Total Subjects: 37: by the applicable
 Total Subjects: 37: University /
 Total Subjects: 37: Organization
+Page |37
 
 [page 39]
 CUET(UG) 2026- INFORMATION BULLETIN
@@ -1251,7 +1251,6 @@ Appendix – III
 List of Examination Cities for CUET (UG) - 2026
 CUET (UG) - 2026 will be conducted in the following Cities, provided there are sufficient
 numbers of candidates in the City:
-Page |39
 S.No.: 1; State/UTs: Andaman And Nicobar Island; CITY: Port Blair; City Code: AN01
 S.No.: 2; Andhra Pradesh; Adoni; AP01
 S.No.: 3; State/UTs: Andhra Pradesh; CITY: Amalapuram; City Code: AP02
@@ -1291,10 +1290,10 @@ S.No.: 36; Assam; Jorhat; AM03
 S.No.: 37; State/UTs: Assam; CITY: Silchar; City Code: AM04
 S.No.: 38; Assam; Tezpur; AM05
 S.No.: 39; State/UTs: Bihar; CITY: Arrah; City Code: BR01
+Page |39
 
 [page 41]
 CUET(UG) 2026- INFORMATION BULLETIN
-Page |40
 S.No.: 40; Bihar; Aurangabad; BR02
 S.No.: 41; State/UTs: Bihar; CITY: Bhagalpur; City Code: BR03
 S.No.: 42; Bihar; Chhapra; BR04
@@ -1341,10 +1340,10 @@ S.No.: 82; Himachal Pradesh; Bilaspur; HP02
 S.No.: 83; State/UTs: Himachal Pradesh; CITY: Hamirpur; City Code: HP03
 S.No.: 84; Himachal Pradesh; Kangra; HP04
 S.No.: 85; State/UTs: Himachal Pradesh; CITY: Kullu; City Code: HP05
+Page |40
 
 [page 42]
 CUET(UG) 2026- INFORMATION BULLETIN
-Page |41
 S.No.: 86; Himachal Pradesh; Mandi; HP06
 S.No.: 87; State/UTs: Himachal Pradesh; CITY: Shimla; City Code: HP07
 S.No.: 88; Himachal Pradesh; Una; HP08
@@ -1391,10 +1390,10 @@ S.No.: 128; Ladakh; Kargil; LL01
 S.No.: 129; State/UTs: Ladakh; CITY: Leh; City Code: LL02
 S.No.: 130; Lakshadweep; Kavaratti; LD01
 S.No.: 131; State/UTs: Madhya Pradesh; CITY: Balaghat; City Code: MP01
+Page |41
 
 [page 43]
 CUET(UG) 2026- INFORMATION BULLETIN
-Page |42
 S.No.: 132; Madhya Pradesh; Bhopal; MP02
 S.No.: 133; State/UTs: Madhya Pradesh; CITY: Chhatarpur; City Code: MP03
 S.No.: 134; Madhya Pradesh; Gwalior; MP04
@@ -1441,10 +1440,10 @@ S.No.: 174; Meghalaya; Tura; MG02
 S.No.: 175; State/UTs: Mizoram; CITY: Aizawl; City Code: MZ01
 S.No.: 176; Nagaland; Dimapur; NL01
 S.No.: 177; State/UTs: Nagaland; CITY: Kohima; City Code: NL02
+Page |42
 
 [page 44]
 CUET(UG) 2026- INFORMATION BULLETIN
-Page |43
 S.No.: 178; Odisha; Angul; OR01
 S.No.: 179; State/UTs: Odisha; CITY: Balangir; City Code: OR02
 S.No.: 180; Odisha; Balasore; OR03
@@ -1491,10 +1490,10 @@ S.No.: 220; Tamil Nadu; Chennai; TN01
 S.No.: 221; State/UTs: Tamil Nadu; CITY: Coimbatore; City Code: TN02
 S.No.: 222; Tamil Nadu; Cuddalore; TN03
 S.No.: 223; State/UTs: Tamil Nadu; CITY: Dharmapuri; City Code: TN04
+Page |43
 
 [page 45]
 CUET(UG) 2026- INFORMATION BULLETIN
-Page |44
 S.No.: 224; Tamil Nadu; Dindigul; TN05
 S.No.: 225; State/UTs: Tamil Nadu; CITY: Erode; City Code: TN06
 S.No.: 226; Tamil Nadu; Kanchipuram; TN07
@@ -1541,10 +1540,10 @@ S.No.: 266; Uttar Pradesh; Ayodhya; UP04
 S.No.: 267; State/UTs: Uttar Pradesh; CITY: Azamgarh; City Code: UP05
 S.No.: 268; Uttar Pradesh; Ballia; UP06
 S.No.: 269; State/UTs: Uttar Pradesh; CITY: Bareilly; City Code: UP07
+Page |44
 
 [page 46]
 CUET(UG) 2026- INFORMATION BULLETIN
-Page |45
 S.No.: 270; Uttar Pradesh; Bulandshahr; UP08
 S.No.: 271; State/UTs: Uttar Pradesh; CITY: Chandauli; City Code: UP09
 S.No.: 272; Uttar Pradesh; Firozabad; UP10
@@ -1591,9 +1590,17 @@ S.No.: 311; Malaysia; Kuala Lumpur; ZZ11
 S.No.: 312; State/UTs: Nepal; CITY: Kathmandu; City Code: ZZ05
 S.No.: 313; Nigeria; Lagos; ZZ12
 S.No.: 314; State/UTs: Oman; CITY: Muscat; City Code: ZZ06
+Page |45
 
 [page 47]
 CUET(UG) 2026- INFORMATION BULLETIN
+S.No.: 315; Qatar; Doha; ZZ03
+S.No.: 316; State/UTs: Saudi Arabia; CITY: Riyadh; City Code: ZZ07
+S.No.: 317; Singapore; Singapore; ZZ09
+S.No.: 318; State/UTs: UAE; CITY: Dubai; City Code: ZZ04
+S.No.: 319; UAE - Abu Dhabi; Abu Dhabi; ZZ13
+S.No.: 320; State/UTs: UAE - Sharjah; CITY: Sharjah; City Code: ZZ08
+S.No.: 321; Washington DC; Washington; ZZ15
 (Disclaimer: NTA reserves the right to change the centre and city at any time, subject to
 availability.)
 Note:
@@ -1603,13 +1610,6 @@ ii. Though every effort will be made to allot a Centre in one of the cities sele
 the NTA reserves the right to allot a city to the candidate which may, in extreme circumstances
 fall out of the options opted by the candidates due to administrative reasons.
 Page |46
-S.No.: 315; Qatar; Doha; ZZ03
-S.No.: 316; State/UTs: Saudi Arabia; CITY: Riyadh; City Code: ZZ07
-S.No.: 317; Singapore; Singapore; ZZ09
-S.No.: 318; State/UTs: UAE; CITY: Dubai; City Code: ZZ04
-S.No.: 319; UAE - Abu Dhabi; Abu Dhabi; ZZ13
-S.No.: 320; State/UTs: UAE - Sharjah; CITY: Sharjah; City Code: ZZ08
-S.No.: 321; Washington DC; Washington; ZZ15
 
 [page 48]
 CUET(UG) 2026- INFORMATION BULLETIN
@@ -1630,8 +1630,6 @@ The prescribed Examination Fee (please see the Information at a Glance) can be p
 any Bank/Payment Gateway in any Payment Mode [service/processing charges per transaction
 and GST (if applicable) are to be borne by the candidate:
 HDFC Bank Ltd
-If Paying through HDFC Bank:
-Page |47
 S. No: 1; Mode of Payment: Net Banking; HDFC BANK: HDFC; NIL Charge
 HDFC BANK: Other Banks; NIL Charge
 S. No: 2; Mode of Payment: Debit Cards; HDFC BANK: HDFC or Other Banks; Transaction up to Rs 2000/-; 0 %
@@ -1639,26 +1637,26 @@ Transaction above Rs 2000/-; 0 %
 S. No: 3; Mode of Payment: Credit Cards; HDFC BANK: Domestic; Nil Charge
 HDFC BANK: International; Nil Charge
 S. No: 4; Mode of Payment: Unified Payment Interface (UPI); HDFC BANK: Nil Charge
+If Paying through HDFC Bank:
 Level: 1; Name: Ecom Support; Email ID: Ecomsupport.delhi@hdfcbank.com
 Level: 2.; Name: Pradeep Yadav; Email ID: Pradeep.yadav10@hdfcbank.com; Contact Number: 9625622301
 Level: 3; Name: Vikram Singh; Email ID: Vikram.singh4@hdfcbank.com; Contact Number: 9799810080
+Page |47
 
 [page 49]
 CUET(UG) 2026- INFORMATION BULLETIN
 SBI
-If Paying through State Bank of India (SBI):
-CANARA BANK
-If paying through Canara Bank:
-Page |48
 S. No: 1; Mode of Payment: Net Banking; STATE BANK OF INDIA: SBI; Rs 5.00+GST
 STATE BANK OF INDIA: Other Banks
 S. No: 2; Mode of Payment: Debit Cards; STATE BANK OF INDIA: Nil
 S. No: 3; Mode of Payment: Credit Cards; STATE BANK OF INDIA: Domestic; 0.80% + GST
 STATE BANK OF INDIA: International; 3.50% of Fee+ GST (Minimum Rs 11/-)
 S. No: 4; Mode of Payment: Unified Payment Interface (UPI); STATE BANK OF INDIA: NIL Charge
+If Paying through State Bank of India (SBI):
 Level: 1; Name: Helpdesk3; Email ID: sbi.00727@sbi.co.in; Contact Number: 08026599990
 Level: 2; Name: Customer Care; Email ID: agmcustomer.Ihodel@sbi.co.in; Contact Number: 1800112211
 Level: 4; Name: Through SMS; Email ID: UNHAPPY (add text); Contact Number: 8008202020
+CANARA BANK
 Sr. No: 1; Mode of Payment: Net Banking; CANARA BANK: Other Banks (Including Canara Bank); Rs.13 + GST
 CANARA BANK: HDFC, ICICI, SBI, AXIS; Rs.17 + GST
 Sr. No: 2; Mode of Payment: Debit Cards; CANARA BANK: Visa/Master; Transaction up to Rs.2000/- 0.40% + GST
@@ -1666,15 +1664,26 @@ Transaction above Rs.2000/- 0.85% + GST
 CANARA BANK: Rupay; NIL Charge
 Sr. No: 3; Mode of Payment: Credit Cards; CANARA BANK: Domestic; 1.10% + GST
 Sr. No: 4; Mode of Payment: Unified Payment Interface (UPI); CANARA BANK: NIL Charge
+If paying through Canara Bank:
 Level: 1; Name: HelpDesk; Email ID: pgsupport@billdesk.com; dssrosdel@canarabank.com; tmcodel@canarabank.com; cb0268@canarabank.com;
 Level: 2; Name: Complaint Management Services; Email ID: pgsupport@billdesk.com dssrosdel@canarabank.com; tmcodel@canarabank.com; cb0268@canarabank.com
 Level: 3; Name: Customer Care; Email ID: pgsupport@billdesk.com dssrosdel@canarabank.com; tmcodel@canarabank.com; cb0268@canarabank.com
 Level: 4; Name: ThroughSMS; Email ID: ---
+Page |48
 
 [page 50]
 CUET(UG) 2026- INFORMATION BULLETIN
 ICICI BANK
+S.No: 1; Mode of Payment: Net Banking; ICICI BANK: ICICI; NIL Charge
+ICICI BANK: Other Banks; 4.00 + GST
+S.No: 2; Mode of Payment: Debit Cards; ICICI BANK: ICICI or Other Banks; Transaction upto Rs 2000/-; 0 %
+Transaction above Rs 2000/-; 0.5 % + GST
+S.No: 3; Mode of Payment: Credit Cards; ICICI BANK: Domestic; 0.40%of Transaction value
+ICICI BANK: International; 2.35%of Transaction value
+S.No: 4; Mode of Payment: Unified Payment Interface (UPI); ICICI BANK: ICICI or other banks; Transaction upto Rs 2000/-; 0 %
+Transaction above Rs 2000/-; 0 % + GST
 If Paying through ICICI Bank:
+Level: 1; Name: Customer support Helpline number (9AM to 6PM); Email ID: pgsupport.ind@worldline.com; Contact Number: 1800222884 (Pls select option 3)
 Note:
 In case, the fee payment status is not ‘OK’, or the Confirmation Page of the Online Application
 is not generated after fee payment (completion of Step 3) the candidate is advised to contact the
@@ -1696,15 +1705,6 @@ successful payment.
 In spite of the above, if a successful transaction is not reflected on the Portal, the candidate
 may contact the NTA Helpline. If the payment issue is still not resolved, the candidate
 Page |49
-S.No: 1; Mode of Payment: Net Banking; ICICI BANK: ICICI; NIL Charge
-ICICI BANK: Other Banks; 4.00 + GST
-S.No: 2; Mode of Payment: Debit Cards; ICICI BANK: ICICI or Other Banks; Transaction upto Rs 2000/-; 0 %
-Transaction above Rs 2000/-; 0.5 % + GST
-S.No: 3; Mode of Payment: Credit Cards; ICICI BANK: Domestic; 0.40%of Transaction value
-ICICI BANK: International; 2.35%of Transaction value
-S.No: 4; Mode of Payment: Unified Payment Interface (UPI); ICICI BANK: ICICI or other banks; Transaction upto Rs 2000/-; 0 %
-Transaction above Rs 2000/-; 0 % + GST
-Level: 1; Name: Customer support Helpline number (9AM to 6PM); Email ID: pgsupport.ind@worldline.com; Contact Number: 1800222884 (Pls select option 3)
 
 [page 51]
 CUET(UG) 2026- INFORMATION BULLETIN
@@ -1969,6 +1969,10 @@ subject) as explained above.
 Let the respective percentiles be denoted by PA, PB, PC, PD, PE, and PF.
 The above data is summarised in the following table. The terms in red colour
 indicate that these are the output of this step.
+Shift S1: Candidate; Raw score; Percentile; Shift S2: Candidat e; Raw score; Percentile
+Shift S1: A; P A; Shift S2: D; P D
+Shift S1: B; P B; Shift S2: E; P E
+Shift S1: C; P C; Shift S2: F; P F
 Since the calculation for percentiles in any shift depends only on the data
 from that shift alone, there is a separate table for each shift.
 Step 2: Pull the percentiles to the marks scale for each session to get
@@ -1984,13 +1988,14 @@ P >P >P =P >P >P
 E A C F B D
 Then the collated table would look as given below:
 Page |59
-Shift S1: Candidate; Raw score; Percentile; Shift S2: Candidat e; Raw score; Percentile
-Shift S1: A; P A; Shift S2: D; P D
-Shift S1: B; P B; Shift S2: E; P E
-Shift S1: C; P C; Shift S2: F; P F
 
 [page 61]
 CUET(UG) 2026- INFORMATION BULLETIN
+Candidate: E; Percentile: P E; RawscoreS1: –
+Candidate: A; Percentile: P A; RawScoreS2: –
+Candidate: C&F; Percentile: P =P C F
+Candidate: B; Percentile: P B; RawScoreS2: –
+Candidate: D; Percentile: P D; RawscoreS1: –
 Candidate C from shift S1 and candidate F from shift S2 have the same
 percentile. The relevant entries under “Raw Score S1” and “Raw Score S2” are
 the actual raw scores 𝑥𝐶 and 𝑦F respectively. This has the obvious
@@ -2009,8 +2014,8 @@ Where:
 - P is the corresponding entry in the “Percentile” column
 - x 1 is the first non-blank entry BELOW X. i.e., x 1 <X and there is
 no other non-blank entry in the column between x
-1
 and X.
+1
 - x 2 is the first non-blank entry ABOVE X. i.e., x 2 > X and
 there is no other non-blank entry in the column between x
 2
@@ -2020,20 +2025,15 @@ column “Raw Score S1”.
 - p 2 is the entry in the “Percentile” column corresponding to x 2 from the
 column “Raw Score S1”.
 Note that there may be several blank entries between x
-1
 and x
-2
 .
+1
+2
 ❖ All the blank entries in column “Raw Score S1” can now be replaced
 by the interpolated values.
 ❖ The blank entries in column “Raw Score S2” are also replaced
 using a similar procedure.
 Page |60
-Candidate: E; Percentile: P E; RawscoreS1: –
-Candidate: A; Percentile: P A; RawScoreS2: –
-Candidate: C&F; Percentile: P =P C F
-Candidate: B; Percentile: P B; RawScoreS2: –
-Candidate: D; Percentile: P D; RawscoreS1: –
 
 [page 62]
 CUET(UG) 2026- INFORMATION BULLETIN
@@ -2041,6 +2041,11 @@ Illustration (Continued):
 The table in the illustrative example would look like the following,
 where the entries in red indicate the additional output at the end of this
 step.
+Candidate: E; Percentile: P E; Raw Score S1: X E; Raw Score S2: 𝑦 𝐸
+Candidate: A; Percentile: P A; Raw Score S2: Y A
+Candidate: C&F; Percentile: P =P C F; Raw Score S2: 𝑦 𝐹
+Candidate: B; Percentile: P B; Raw Score S2: Y B
+Candidate: D; Percentile: P D; Raw Score S1: X D; Raw Score S2: 𝑦 𝐷
 Step3: Calculation of the Normalised Score
 Now for each subject, there is a score assigned to each percentile value for
 each session. The Normalised score, Z, corresponding to a percentile
@@ -2049,17 +2054,12 @@ Where 𝑢𝐴, 𝑢𝐵, … … … . . 𝑢𝑡 denote the raw scores corresp
 each of the different sessions
 Illustration (Continued):
 The final table in the illustrative example would be as follows:
-Page |61
-Candidate: E; Percentile: P E; Raw Score S1: X E; Raw Score S2: 𝑦 𝐸
-Candidate: A; Percentile: P A; Raw Score S2: Y A
-Candidate: C&F; Percentile: P =P C F; Raw Score S2: 𝑦 𝐹
-Candidate: B; Percentile: P B; Raw Score S2: Y B
-Candidate: D; Percentile: P D; Raw Score S1: X D; Raw Score S2: 𝑦 𝐷
 Candidate: E; Percentile: P E; Raw ScoreS1: X E; Raw ScoreS2: 𝑦 𝐸; Normalized Score: (X + 𝑦 )/2 E 𝐸
 Candidate: A; Percentile: P A; Raw ScoreS2: Y A; Normalized Score: (𝑥 +Y )/2 𝐴 A
 Candidate: C&F; Percentile: P =P C F; Raw ScoreS2: 𝑦 𝐹; Normalized Score: (𝑥 + 𝑦 )/2 𝐶 𝐹
 Candidate: B; Percentile: P B; Raw ScoreS2: Y B; Normalized Score: (𝑥 +Y )/2 𝐵 B
 Candidate: D; Percentile: P D; Raw ScoreS1: X D; Raw ScoreS2: 𝑦 𝐷; Normalized Score: (X + 𝑦 )/2 D 𝐷
+Page |61
 
 [page 63]
 CUET(UG) 2026- INFORMATION BULLETIN
@@ -2068,22 +2068,26 @@ Normalized Score: -
 Example: Suppose a test was held in 4 phases of examinees as per
 details given below: -
 (Allocation of Days and shifts were done randomly)
-i) Highest Raw Score and Percentile Score: -
-Page |62
 No of Candidates: Absent; Appeared; Total; Raw Score: Highest; Lowest
 Session: Session-1; Day: Day-1; Shift: Shift-1; No of Candidates: 3974; 28012; 31986; Raw Score: 200; -40
 Session: Session-2; Day: Day-1; Shift: Shift-2; No of Candidates: 6189; 32541; 38730; Raw Score: 194; -36
 Session: Session-3; Day: Day-2; Shift: Shift-1; No of Candidates: 6036; 41326; 47362; Raw Score: 188; -36
 Session: Session-4; Day: Day-2; Shift: Shift-2; No of Candidates: 9074; 40603; 49677; Raw Score: 200; -40
 Session: Total (Session-1 to Session-4); No of Candidates: 25273; 142482; 167755; Raw Score: 200; -40
+i) Highest Raw Score and Percentile Score: -
 Session: Session- 1; Total Candidates Appeared: 28012; Highest Raw Score: 200; Candidates who scored EQUAL OR LESS THAN Highest Raw Score: 28012; Percentile Score: 100.0000000 [(28012/28012) *100]; Remarks: i.e., All the highest raw scores would be normalized to 100 Percentile Score for their respective session.
 Session: Session- 2; Total Candidates Appeared: 32541; Highest Raw Score: 194; Candidates who scored EQUAL OR LESS THAN Highest Raw Score: 32541; Percentile Score: 100.0000000 [(32541/32541) *100]
 Session: Session- 3; Total Candidates Appeared: 41326; Highest Raw Score: 188; Candidates who scored EQUAL OR LESS THAN Highest Raw Score: 41326; Percentile Score: 100.0000000 [(41326/41326) *100]
 Session: Session- 4; Total Candidates Appeared: 40603; Highest Raw Score: 200; Candidates who scored EQUAL OR LESS THAN Highest Raw Score: 40603; Percentile Score: 100.0000000 [(40603/40603) *100]
+Page |62
 
 [page 64]
 CUET(UG) 2026- INFORMATION BULLETIN
 ii) Lowest Score and Percentile Score: -
+Session: Session-1; Total Candidat es Appeare d: 28012; Lowes t Raw Score: -40; Candidates who scored EQUAL OR LESS THAN Highest Raw Score: 1; Percentile Score: 0.0035699[(1/28012)*100]; Remarks: i.e., the Percentile Score of all the lowest raw scores are different i.e., Percentile Score depends on the total number of candidates who have taken the examination for their respective session.
+Session: Session-2; Total Candidat es Appeare d: 32541; Lowes t Raw Score: -36; Candidates who scored EQUAL OR LESS THAN Highest Raw Score: 1; Percentile Score: 0.003073[(1/32541)*100]
+Session: Session-3; Total Candidat es Appeare d: 41326; Lowes t Raw Score: -36; Candidates who scored EQUAL OR LESS THAN Highest Raw Score: 1; Percentile Score: 0.0024198[(1/41326)*100]
+Session: Session-4; Total Candidat es Appeare d: 40603; Lowes t Raw Score: -40; Candidates who scored EQUAL OR LESS THAN Highest Raw Score: 1; Percentile Score: 0.0024629[(1/40603)*100]
 Step1: Convert Raw Score into Percentile Score
 The percentile score for this candidate is then calculated as:
 𝑁𝑜. 𝑜𝑓 𝐶𝑎𝑛𝑑𝑖𝑑𝑎𝑡𝑒𝑠 𝑎𝑝𝑝𝑒𝑎𝑟𝑒𝑑 𝑓𝑟𝑜𝑚 𝑡ℎ𝑒 𝑠𝑒𝑠𝑠𝑖𝑜𝑛
@@ -2092,14 +2096,9 @@ The percentile score for this candidate is then calculated as:
 Total No. of Candidates who appeared in the
 session
 Page |63
-Session: Session-1; Total Candidat es Appeare d: 28012; Lowes t Raw Score: -40; Candidates who scored EQUAL OR LESS THAN Highest Raw Score: 1; Percentile Score: 0.0035699[(1/28012)*100]; Remarks: i.e., the Percentile Score of all the lowest raw scores are different i.e., Percentile Score depends on the total number of candidates who have taken the examination for their respective session.
-Session: Session-2; Total Candidat es Appeare d: 32541; Lowes t Raw Score: -36; Candidates who scored EQUAL OR LESS THAN Highest Raw Score: 1; Percentile Score: 0.003073[(1/32541)*100]
-Session: Session-3; Total Candidat es Appeare d: 41326; Lowes t Raw Score: -36; Candidates who scored EQUAL OR LESS THAN Highest Raw Score: 1; Percentile Score: 0.0024198[(1/41326)*100]
-Session: Session-4; Total Candidat es Appeare d: 40603; Lowes t Raw Score: -40; Candidates who scored EQUAL OR LESS THAN Highest Raw Score: 1; Percentile Score: 0.0024629[(1/40603)*100]
 
 [page 65]
 CUET(UG) 2026- INFORMATION BULLETIN
-Page |64
 Candidate: 20020720; Raw Score S1: 200; Percentile Score: 100
 Candidate: A20411664; Raw Score S1: 192; Percentile Score: 99.969144
 Candidate: A20018569; Raw Score S1: 190; Percentile Score: 99.831255
@@ -2161,12 +2160,12 @@ Candidate: D21237483; Raw Score S4: 24; Percentile Score: 12.1887008
 Candidate: D21077463; Raw Score S4: 1; Percentile Score: 11.5349248
 Candidate: D20348188; Raw Score S4: -2; Percentile Score: 11.0243302
 Candidate: D25463225; Raw Score S4: -40; Percentile Score: 0.053034
+Page |64
 
 [page 66]
 CUET(UG) 2026- INFORMATION BULLETIN
 Step 2: Pull Back the percentiles to the scale of the marks for each session to get
 Normalized marks.
-Page |65
 Candidate: A20020720=B20123935=C201 50694=D20479616; Percentile Score: 100; Raw Score S1: 200; Raw Score S2: 194; Raw Score S3: 188; Raw Score S4: 200
 Candidate: B20012622=D20040337; Percentile Score: 99.99904053; Raw Score S1: -; Raw Score S2: 192; Raw Score S3: -; Raw Score S4: 194
 Candidate: A20411664=C20087997; Percentile Score: 99.9691438; Raw Score S1: 192; Raw Score S2: -; Raw Score S3: 186; Raw Score S4: -
@@ -2206,12 +2205,12 @@ Candidate: B20549576; Percentile Score: 10.39474209; Raw Score S1: -; Raw Score 
 Candidate: B20098269; Percentile Score: 10.2430506; Raw Score S1: -; Raw Score S2: -30; Raw Score S3: -; Raw Score S4: -
 Candidate: C26598636; Percentile Score: 0.0539983; Raw Score S1: -; Raw Score S2: -; Raw Score S3: -22; Raw Score S4: -
 Candidate: A26596462=B20071356=C265 96462=D25463225; Percentile Score: 0.053034; Raw Score S1: 40; Raw Score S2: -36; Raw Score S3: -36; Raw Score S4: -40
+Page |65
 
 [page 67]
 CUET(UG) 2026- INFORMATION BULLETIN
 In the remaining part of Step 2, the blank entries in the Raw Score Columns
 are filled up using following linear interpolation Formulae:
-Page |66
 Candidate: A20020720=B20123935=C20150694=D20479616; Percentile Score: 100; Raw Score S1: 200; Raw Score S2: 194; Raw Score S3: 188; Raw Score S4: 200
 Candidate: B20012622=D20040337; Percentile Score: 99.9990405; Raw Score S1: 199.7512409; Raw Score S2: 192; Raw Score S3: 187.93781; Raw Score S4: 194
 Candidate: A20411664=C20087997; Percentile Score: 99.9691438; Raw Score S1: 192; Raw Score S2: 171.96504; Raw Score S3: 186; Raw Score S4: 171.96504
@@ -2251,6 +2250,7 @@ Candidate: B20549576; Percentile Score: 10.3947421; Raw Score S1: -8.1831815; Ra
 Candidate: B20098269; Percentile Score: 10.2430506; Raw Score S1: -8.6498685; Raw Score S2: -30; Raw Score S3: -4.685987; Raw Score S4: -4.706027
 Candidate: C26598636; Percentile Score: 0.0539983; Raw Score S1: -39.9970333; Raw Score S2: -35.99943; Raw Score S3: -22; Raw Score S4: -39.99666
 Candidate: A26596462=B20071356=C26596462=D25463225; Percentile Score: 0.053034; Raw Score S1: -40; Raw Score S2: -36; Raw Score S3: -36; Raw Score S4: -40
+Page |66
 
 [page 68]
 CUET(UG) 2026- INFORMATION BULLETIN
@@ -2260,10 +2260,6 @@ corresponding to a percentile value P, is calculated as Z= Average of (𝑢𝐴,
 𝑢𝐴 + 𝑢𝐵 + 𝑢𝐶 +,…..+ 𝑢𝑡/ t
 Where 𝑢𝐴, 𝑢𝐶,………..𝑢𝑡 denote the raw scores corresponding to the percentile P in each of the
 different sessions
-The above method is based on the work: “Normalization of marks in multi-
-session examinations”, Abhay G. Bhatt et al, CURRENT SCIENCE, Vol. 118,
-No. 1, 10 January 2020.
-Page |67
 Candidate: A20020720=B20123935=C20150694=D204 79616; Percentile Score: 100; Raw Score S1: 200; Raw Score S2: 194; Raw Score S3: 188; Raw Score S4: 200; Normalised Marks: 195.5
 Candidate: B20012622=D20040337; Percentile Score: 99.999041; Raw Score S1: 199.7512409; Raw Score S2: 192; Raw Score S3: 187.9378; Raw Score S4: 194; Normalised Marks: 193.4223
 Candidate: A20411664=C20087997; Percentile Score: 99.969144; Raw Score S1: 192; Raw Score S2: 171.965; Raw Score S3: 186; Raw Score S4: 171.965; Normalised Marks: 180.4825
@@ -2303,6 +2299,10 @@ Candidate: B20549576; Percentile Score: 10.394742; Raw Score S1: -8.1831815; Raw
 Candidate: B20098269; Percentile Score: 10.243051; Raw Score S1: -8.6498685; Raw Score S2: -30; Raw Score S3: -4.68599; Raw Score S4: -4.70603; Normalised Marks: -12.0105
 Candidate: C26598636; Percentile Score: 0.0539983; Raw Score S1: -39.9970333; Raw Score S2: -35.9994; Raw Score S3: -22; Raw Score S4: -39.9967; Normalised Marks: -34.4983
 Candidate: A26596462=B20071356=C26596462=D254 63225; Percentile Score: 0.053034; Raw Score S1: -40; Raw Score S2: -36; Raw Score S3: -36; Raw Score S4: -40; Normalised Marks: -38
+The above method is based on the work: “Normalization of marks in multi-
+session examinations”, Abhay G. Bhatt et al, CURRENT SCIENCE, Vol. 118,
+No. 1, 10 January 2020.
+Page |67
 
 [page 69]
 CUET(UG) 2026- INFORMATION BULLETIN
@@ -2360,13 +2360,13 @@ with the assistance of scribe.
 conducted by recruitment agencies as well as academic institutions and is valid upto (it
 is valid for maximum period of six months or less as may be certified by the medical authority)
 Signature of Medical Authority
+(Signature & Name): Orthopedic / PMR specialist; (Signature & Name): Clinical Psychologist/ Rehabilitation Psychologist/Psychiatrist / Special Educator; (Signature & Name): Neurologist (if available); (Signature & Name): Occupational therapist (if available); (Signature & Name): Other Expert, as nominated by the Chairperson (if any)
+(Signature & Name): (Signature & Name)
+(Signature & Name): Chief Medical Officer/Civil Surgeon/Chief District Medical Officer………Chairperson
 Name of Government Hospital/Health Care Centre with Seal
 Place:
 Date:
 Page | 72
-(Signature & Name): Orthopedic / PMR specialist; (Signature & Name): Clinical Psychologist/ Rehabilitation Psychologist/Psychiatrist / Special Educator; (Signature & Name): Neurologist (if available); (Signature & Name): Occupational therapist (if available); (Signature & Name): Other Expert, as nominated by the Chairperson (if any)
-(Signature & Name): (Signature & Name)
-(Signature & Name): Chief Medical Officer/Civil Surgeon/Chief District Medical Officer………Chairperson
 
 [page 74]
 CUET(UG) 2026- INFORMATION BULLETIN

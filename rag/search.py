@@ -13,6 +13,8 @@ from build_index import COLLECTION, DB_DIR
 
 # Cosine distance above this counts as "not relevant". Starting guess: tune it.
 MAX_DISTANCE = 0.6
+# Looser limit once the question has already picked a document. A guess: tune it.
+MAX_DISTANCE_IN_DOC = 0.8
 # Must stay identical to the system prompt used in training.
 SYSTEM = ("You are a career guide for Indian school students in classes 9 to 12. "
           "Use simple, kind language. Keep the answer under 150 words. "
@@ -56,6 +58,28 @@ def expand(question):
     return question
 
 
+def names_same_exam(question, text):
+    """If the question names an exam, the chunk must mention that exam."""
+    asked = [(short, full) for short, full in SHORT_FORMS.items()
+             if re.search(rf"\b{short}\b|{full}", question, flags=re.I)]
+    return not asked or any(
+        re.search(rf"\b{short}\b|{full}", text, flags=re.I)
+        for short, full in asked)
+
+
+def exams_in(question):
+    return [(short, full) for short, full in SHORT_FORMS.items()
+            if re.search(rf"\b{short}\b|{full}", question, flags=re.I)]
+
+
+def topic_of(question):
+    """'What is the eligibility for NEET?' -> 'eligibility'"""
+    for short, full in SHORT_FORMS.items():
+        question = re.sub(rf"{full}|\b{short}\b|\(?\bUG\b\)?", " ", question,
+                          flags=re.I)
+    return " ".join(tokenize(question))
+
+
 def rank_chunks(question, profile=None, pool=20):
     """All candidate chunks, best first, before the relevance cut-off."""
     collection = chromadb.PersistentClient(path=DB_DIR).get_collection(COLLECTION)
@@ -64,20 +88,31 @@ def rank_chunks(question, profile=None, pool=20):
     allowed = collection.get(where=where, include=["documents", "metadatas"])
     if not allowed["ids"]:
         return []
-    # Used only for searching; the model still gets the original question.
-    question = expand(question)
     docs = dict(zip(allowed["ids"],
                     zip(allowed["documents"], allowed["metadatas"])))
 
-    result = collection.query(query_texts=[question], where=where,
+    # Used only for searching; the model still gets the original question.
+    query, picked = expand(question), False
+    titles = [rf"\b{short}\b" for short, _ in exams_in(question)]
+    own = {i: d for i, d in docs.items()
+           if any(re.search(t, d[1]["title"], flags=re.I) for t in titles)}
+    if own:
+        docs, picked = own, True
+        where = {"title": {"$in": sorted({d[1]["title"] for d in own.values()})}}
+        profile_where = profile_filter(profile or {})
+        if profile_where:
+            where = {"$and": [where, profile_where]}
+        query = topic_of(question) or query
+
+    result = collection.query(query_texts=[query], where=where,
                               n_results=min(pool, len(docs)),
                               include=["distances"])
     vector = result["ids"][0]
     distance = dict(zip(vector, result["distances"][0]))
 
-    words = set(tokenize(question))
+    words = set(tokenize(query))
     tokens = [tokenize(text) for text, _ in docs.values()]
-    scores = BM25Okapi(tokens).get_scores(tokenize(question))
+    scores = BM25Okapi(tokens).get_scores(tokenize(query))
     ranked = sorted(zip(scores, docs, tokens), key=lambda x: x[0], reverse=True)
     keyword = [i for _, i, t in ranked if words & set(t)][:pool]
 
@@ -87,14 +122,17 @@ def rank_chunks(question, profile=None, pool=20):
         for rank, chunk_id in enumerate(ranking):
             fused[chunk_id] = fused.get(chunk_id, 0) + 1 / (60 + rank + 1)
 
-    return [{"text": docs[i][0], "distance": distance.get(i), **docs[i][1]}
+    return [{"text": docs[i][0], "distance": distance.get(i), "picked": picked,
+             **docs[i][1]}
             for i in sorted(fused, key=fused.get, reverse=True)]
 
 
 def search(question, profile=None):
     """Return the single best relevant chunk, or None."""
     for hit in rank_chunks(question, profile):
-        if hit["distance"] is not None and hit["distance"] <= MAX_DISTANCE:
+        limit = MAX_DISTANCE_IN_DOC if hit["picked"] else MAX_DISTANCE
+        if (hit["distance"] is not None and hit["distance"] <= limit
+                and (hit["picked"] or names_same_exam(question, hit["text"]))):
             return hit
     return None
 
