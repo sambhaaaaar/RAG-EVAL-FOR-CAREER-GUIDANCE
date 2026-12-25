@@ -55,7 +55,9 @@ When nothing relevant is found, the user message is only the question.
 2. Convert it:
    `python scraping/clean_pdf.py data/raw/name.pdf --url "LINK"`
 3. Add a row to `data/sources.csv`: `file,title,class_level,stream,state`.
-   Use `all` when it applies to everyone. For an exam document, put the exam's short name
+   Use `all` when it applies to everyone. `class_level` takes one class, a range (`9 to 10`),
+   a list (`9;12`) or `college`; `stream` takes `science`, `commerce`, `humanities` or a list
+   (`science;commerce`). Scholarship documents need `Scholarship` in the title. For an exam document, put the exam's short name
    in the title (for example `NTA - NEET information bulletin`), because search relies on it.
 4. Run `python rag/build_index.py`.
 

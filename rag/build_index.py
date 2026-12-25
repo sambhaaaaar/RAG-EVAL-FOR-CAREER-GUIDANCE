@@ -86,6 +86,33 @@ def chunk_document(body):
     return useful or chunks
 
 
+CLASSES = ["9", "10", "11", "12", "college"]
+STREAMS = ["science", "commerce", "humanities"]
+
+
+def parse_values(text, allowed, filename):
+    """'9 to 12', '9-10', '9;11' or 'all' -> the set of values meant."""
+    text = (text or "all").strip().lower()
+    if text == "all":
+        return set(allowed)
+    values = set()
+    for part in text.split(";"):
+        ends = [x.strip() for x in re.split(r"-|\bto\b", part)]
+        if (len(ends) > 2 or any(x not in allowed for x in ends)
+                or allowed.index(ends[0]) > allowed.index(ends[-1])):
+            raise SystemExit(f"sources.csv, {filename}: cannot read '{text}'")
+        values.update(allowed[allowed.index(ends[0]):allowed.index(ends[-1]) + 1])
+    return values
+
+
+def flags(tag, filename):
+    """One True/False field per class and stream, so filters can match any."""
+    classes = parse_values(tag.get("class_level"), CLASSES, filename)
+    streams = parse_values(tag.get("stream"), STREAMS, filename)
+    return {**{f"class_{c}": c in classes for c in CLASSES},
+            **{f"stream_{s}": s in streams for s in STREAMS}}
+
+
 def load_tags():
     if not TAGS_FILE.exists():
         return {}
@@ -109,8 +136,8 @@ def main():
                 "source_url": meta["source_url"],
                 "retrieved": meta["retrieved"],
                 "page": page,
-                **{k: (tag.get(k) or "all").strip().lower()
-                   for k in ("class_level", "stream", "state")},
+                "state": (tag.get("state") or "all").strip().lower(),
+                **flags(tag, meta["file"]),
             })
     if not ids:
         raise SystemExit(f"No text found in {PROCESSED}")

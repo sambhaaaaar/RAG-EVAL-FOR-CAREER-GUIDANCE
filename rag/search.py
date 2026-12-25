@@ -41,9 +41,18 @@ def tokenize(text):
 
 
 def profile_filter(profile):
-    """Match documents tagged for this student, or tagged 'all'."""
-    clauses = [{key: {"$in": [str(value).lower(), "all"]}}
-               for key, value in profile.items() if value]
+    """Match documents that apply to this student."""
+    clauses = []
+    for key, value in profile.items():
+        if not value:
+            continue
+        value = str(value).strip().lower()
+        if key == "class_level":
+            clauses.append({f"class_{value}": True})
+        elif key == "stream":
+            clauses.append({f"stream_{value}": True})
+        else:
+            clauses.append({key: {"$in": [value, "all"]}})
     if len(clauses) > 1:
         return {"$and": clauses}
     return clauses[0] if clauses else None
@@ -93,7 +102,10 @@ def rank_chunks(question, profile=None, pool=20):
 
     # Used only for searching; the model still gets the original question.
     query, picked = expand(question), False
-    titles = [rf"\b{short}\b" for short, _ in exams_in(question)]
+    # A scholarship question goes to scholarship documents, even if it names an exam.
+    scholarship = "scholarship" in question.lower()
+    titles = (["scholarship"] if scholarship
+              else [rf"\b{short}\b" for short, _ in exams_in(question)])
     own = {i: d for i, d in docs.items()
            if any(re.search(t, d[1]["title"], flags=re.I) for t in titles)}
     if own:
@@ -102,7 +114,8 @@ def rank_chunks(question, profile=None, pool=20):
         profile_where = profile_filter(profile or {})
         if profile_where:
             where = {"$and": [where, profile_where]}
-        query = topic_of(question) or query
+        if not scholarship:
+            query = topic_of(question) or query
 
     result = collection.query(query_texts=[query], where=where,
                               n_results=min(pool, len(docs)),
